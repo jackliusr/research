@@ -1,6 +1,6 @@
 # Open-Weight Model Adoption - The Permission and the Ladder: Why Qwen Spreads, and Where It Is Shut Out
 
-> **Author:** Jack Liu Shurui · **Role:** Solution Architect
+> **Author:** Jack Liu Shurui, Solution Architect
 > **Repo:** [github.com/jackliusr/research](https://github.com/jackliusr/research)
 > **Series:** Open-Weight Model Adoption - Licence, Ladder and Jurisdiction
 > **Focus:** Banking and regulated industries (Singapore, EU, global)
