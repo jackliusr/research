@@ -59,7 +59,7 @@ Nothing here restates 11.1's four reviewability criteria or 11.2's versioning ar
 One disambiguation, because the search term is overloaded: this guide takes the *artefact* sense of "skill evaluation" - evaluating a packaged agent skill, as in Agent Skills and `SKILL.md` - because that continues this repository's agent-architecture shelf, and a reader who arrived meaning the other sense, people's skills and competency frameworks, should stop here.
 
 The counts below are the measurement behind the choice.
-All were run on 2 December 2026 at the repository root, with `--include='*.md'`.
+All were run on 2 December 2026 at the repository root, with `--include='*.md'`, before this file existed.
 
 | Command | Result |
 |---|---|
@@ -67,6 +67,10 @@ All were run on 2 December 2026 at the repository root, with `--include='*.md'`.
 | `grep -rliE 'skill (evaluation\|eval)' --include='*.md' .` | **0 files** |
 | `grep -rliE 'skill library\|skill registry' --include='*.md' .` | **4 files** |
 | `grep -rli 'skill' --include='*.md' .` | **320 files** |
+
+These are the pre-existence baseline, which is the gap being measured.
+Re-run today and each count rises by one, because this guide now matches its own pattern: 12, 1 and 5, with the raw count at 321.
+That is the honest form of the number - the repository held 11 artefact mentions and no evaluation of them until this file was written.
 
 The raw count is the misleading one, and it needs saying plainly: "skill" is a severe false friend in this repository.
 The 320 files include the skill-gap career guides under `personal/`, `management/facilitation_skills_guide.md`, `technology/storytelling_skills_guide.md`, and dozens more.
@@ -836,7 +840,7 @@ A preprint marked ✅ means the paper says it, not that it is true.
 | 25 | Automated judgement of a skill artefact is unreliable: the best detector still misses 4.9% of malicious and flags 17.8% of benign skills | arXiv:2611.30913 | 23 Nov 2026 | preprint | ⚠ | Best of six detectors over 1,477 skills from seven datasets; their datasets |
 | 26 | A skill that succeeded yesterday may be executable today without being justified for reuse today, and a Warranted Reuse Claim ties authorization to a version, context, evidence and defeaters | arXiv:2611.23990 | 18 Nov 2026 | preprint | ✅ | A proposal; the authors state it is not an implemented verifier |
 | 27 | Evaluation sets can inherit the same erroneous specification, so tests may cover only observable clauses and outcome oracles may be absent | arXiv:2611.23990 | 18 Nov 2026 | preprint | ✅ | The contamination citation |
-| 28 | Repository state: 11 files match the artefact pattern, 0 match "skill evaluation", 4 mention a skill library or registry, 320 match "skill" raw | this repository, `grep` at root | 2 Dec 2026 | documented practice | ✅ | Reproducible from section 1's commands |
+| 28 | Repository state: 11 files match the artefact pattern, 0 match "skill evaluation", 4 mention a skill library or registry, 320 match "skill" raw | this repository, `grep` at root | 2 Dec 2026 | documented practice | ✅ | Pre-existence baseline; including this guide the counts are 12, 1, 5 and 321 |
 | 29 | Section 11 of the 819-line skills guide spans lines 569-613, exactly 45 lines | this repository, `awk` | 2 Dec 2026 | documented practice | ✅ | The gap this guide fills |
 | 30 | A skill's value equals its pass rate | none | - | - | ❌ | Rejected: a pass rate cannot separate a skill that helped from one that merely loaded |
 | 31 | A specific percentage of teams or libraries evaluate their skills | none | - | - | ❌ | Rejected as unmeasured; no such figure is asserted anywhere in this guide |
