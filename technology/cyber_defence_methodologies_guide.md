@@ -694,7 +694,7 @@ Everything else follows from it. The heatmap was not a lie in any individual cel
 
 Now the thesis, amended as section 1.4 promised it would be: **a methodology that cannot name where it accepted risk is decoration.** Cymbal Bank had accepted a risk and had not named it, so the acceptance was made by nobody, reviewed by nobody, and resourced by accident.
 
-So name it, as this guide has asked throughout. Cymbal Bank had accepted that its crown-jewel payment path - the gateway, the payment rails connection and the privileged identities that operate them - was protected by **one detection with one owner and no roster cover**, that a fortnight of unread alerts on that path was possible at any time, and that the bank's own reporting could not have detected it. That is the acceptance. It is uncomfortable to write, it is specific enough to be argued with, and it would have taken one paragraph in the risk register to make it a decision rather than an oversight.
+So name it, as this guide has asked throughout. Cymbal Bank had accepted that its crown-jewel payment path - the gateway, the payment rails connection and the privileged identities that operate them - was protected by **four detections maintained by one person, none of them carrying an owner in its metadata and none with roster cover**, that a fortnight of unread alerts on that path was possible at any time, and that the bank's own reporting could not have detected it. That is the acceptance. It is uncomfortable to write, it is specific enough to be argued with, and it would have taken one paragraph in the risk register to make it a decision rather than an oversight.
 
 The bank did not write the paragraph. That, and not the heatmap, is the finding.
 
