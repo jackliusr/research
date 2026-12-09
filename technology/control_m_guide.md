@@ -446,7 +446,8 @@ jobs:
 | **TWS (IBM)** | IBM mainframe shops | ★★★★★ | ★★ | High | ★★★★ |
 | **AutoSys (CA/Broadcom)** | CA ecosystem, simpler setups | ★★★ | ★★ | High | ★★★ |
 | **Apache Airflow** | Data pipelines, Python-native | ☆☆☆ | ★★★★★ | Free | ★★ |
-| **Dollar Universe** | SAP-centric environments | ★★★ | ★★ | High | ★★★ |
+| **Automic (UC4)** | SAP-centric, Windows-heavy estates | ★★ | ★★★ | High | ★★★★ |
+| **Dollar Universe** | Unix/Linux batch, legacy estates | ★★★ | ★★ | High | ★★★ |
 | **JAMS (MVP)** | Windows/.NET shops | ☆☆☆ | ★★★ | Moderate | ★ |
 | **Stonebranch** | Modern multi-platform | ★★★ | ★★★★ | High | ★★★ |
 

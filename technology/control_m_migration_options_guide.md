@@ -153,13 +153,15 @@ A bank with 2000+ agents may pay $2M–$5M annually in licensing + maintenance.
 
 ## 4. Commercial Alternatives
 
-### 4.1 Dollar Universe (UC4 / AutoMate)
+### 4.1 Broadcom Automic Automation (formerly UC4)
 
-**Vendor:** AutoMate (formerly UC4). Enterprise WLA with strong Windows and SAP focus. Competitive pricing (30–50% less than Control-M).
+**Vendor:** Broadcom. Lineage: UC4 Software, rebranded as Automic in 2013, acquired by CA Technologies in 2017, then by Broadcom in 2018.
 
-**Strengths:** Excellent Windows support (native PowerShell/.NET), good SAP integration, lower administration overhead, competitive pricing.
-**Weaknesses:** Weaker mainframe support, smaller ecosystem, fewer banking references.
-**Best for:** Windows-heavy environments, SAP-centric orgs, cost-sensitive migrations.
+**Strengths:** Excellent Windows support (native PowerShell/.NET), good SAP integration, lower administration overhead than Control-M, strong dependency and scheduling semantics.
+**Weaknesses:** Weaker mainframe support than CA ESP, smaller ecosystem than Control-M, and a shrinking pool of practitioners as the product changes hands.
+**Best for:** Windows-heavy environments, SAP-centric organisations, and estates already standardised on a Broadcom scheduler.
+
+**Not the same product:** Dollar Universe is distinct from Automic and predates it. It was developed by the French vendor ORSYP, acquired by Automic Software in 2014, and so carried into CA in 2017 and Broadcom in 2018 alongside Automic. Its heritage is Unix/Linux batch built around the "uproc" process abstraction. Both sit in one vendor's portfolio but answer to different agents, different object models and different migration paths — a selection exercise that treats them as one product will misprice both.
 
 ### 4.2 Broadcom CA Workload Automation (CA WA / ESP)
 
@@ -197,7 +199,8 @@ A bank with 2000+ agents may pay $2M–$5M annually in licensing + maintenance.
 
 | Tool | Deployment | Scheduling | Monitoring | File Transfer | K8s | Cloud | Mainframe | Pricing | Best For |
 |---|---|---|---|---|---|---|---|---|---|
-| Dollar Universe | On-prem/Cloud | Excellent | Good | Good | Limited | Moderate | Weak | Per-agent/sub | Windows-heavy, SAP shops |
+| Automic (UC4) | On-prem/Cloud | Excellent | Good | Good | Limited | Moderate | Weak | Per-agent/sub | Windows-heavy, SAP shops |
+| Dollar Universe | On-prem | Good | Good | Good | Limited | Moderate | Weak | Per-agent/sub | Unix/Linux batch, legacy estates |
 | CA WA | On-prem | Excellent | Excellent | Good | Limited | Moderate | **Excellent** | Per-MIP/agent | Mainframe-heavy banks |
 | RunMyJobs | **SaaS**/Hybrid | Good | Good | Good | Limited | **Good** | Moderate | SaaS subscription | Cloud-forward, fast deployment |
 | Stonebranch UAC | On-prem/SaaS | Excellent | Good | Good | **Good** | **Good** | Moderate | Per-agent/sub | Event-driven, API-first |
@@ -640,6 +643,8 @@ for j in jobs.get('jobs', []):
 | Simple K8s tasks | Kubernetes CronJob |
 
 ### 10.3 TCO Comparison (3-Year Enterprise Estimates)
+
+*Provenance: the figures below are the guide's own order-of-magnitude planning ranges, not vendor quotes, not a benchmark, and not derived from a published source. Licensing for every commercial WLA named here is negotiated, and the spread between a small estate and a large one is wider than the spread between vendors. Treat these as a budgeting shape to be replaced with real quotes before any decision; the ranking is more trustworthy than the numbers.*
 
 | Tool | Licensing (Annual) | Infra | Admin FTE | Training | 3-Year TCO |
 |---|---|---|---|---|---|
