@@ -485,6 +485,30 @@ Given that the probabilistic core cannot be made unconditionally reproducible, t
 
 For where on the deterministic-to-autonomous spectrum a task should sit — and whether it should involve a model at all — see [ai_llm/agents_work_fall_apart_guide.md](ai_llm/agents_work_fall_apart_guide.md). This guide's contribution is narrower: the determinism *surface* and the honest statement of what cannot be guaranteed.
 
+### 9.9 The Reproducibility Manifest
+
+Sections 9.1 to 9.8 settle what can and cannot be made deterministic. This subsection is the artefact that makes the answer checkable, because there is a distinction the discussion usually collapses.
+
+**Deterministic and reproducible are not the same property.** Determinism is a property of the system: no observable variance across runs. Reproducibility is a property of a run: a third party holding the record can reconstruct what happened. A system can be reproducible without being deterministic — record the seed and the sampled token, and replay is exact. A system can equally be deterministic without being reproducible: run it twice, get the same answer, and hold nothing on file that shows why. An audit needs the second property. Engineers keep building the first.
+
+**The manifest is the unit of reproducibility, not the model.** No model version string is sufficient, and no prompt hash is sufficient, because a run is reproducible only when every input to it is named. The manifest is the structured header that names them. A run without one is repeatable, which is a different and much weaker claim.
+
+| Layer | What the manifest records | Why omitting it breaks reproduction |
+|---|---|---|
+| Model | Exact model identifier rather than an alias; weight hash where the weights are local; `system_fingerprint` where the model is served | `-latest` aliases and provider-side rollouts change token probabilities with no version change visible to the caller |
+| Decoding | temperature, top_p, max_tokens, seed, stop sequences, and whether the provider honoured them | Several reasoning models ignore or reject a temperature argument, so a recorded `temperature: 0` may describe a request the provider did not follow |
+| Prompts | System prompt hash, tool JSON schemas, the version of every few-shot example | A prompt edited without a hash bump makes two different runs look identical in the log |
+| Data | Vector index version, database transaction id or point-in-time timestamp, the frozen tool responses | A row updated between runs changes the trajectory; the manifest is what turns that difference from mysterious into visible |
+| Runtime | Inference engine and version, batch configuration, hardware class, determinism flags | Batch composition, kernel selection and hardware class move logits even at temperature 0 |
+
+**On `system_fingerprint`.** Where the model is served by a provider, this field is the only backend-change signal available. OpenAI's own API reference states the position plainly: *"Determinism is not guaranteed, and you should refer to the system_fingerprint response parameter to monitor changes in the backend."* That sentence is worth reading twice, because it does two things at once: the provider declines to guarantee determinism, and in the same breath names the field that shows when the backend moved. Recording it per run converts a silent provider rollout from an unexplained behavioural change into a timestamped event.
+
+**The seed is a request, not a contract.** The same reference documents the seed as a *"best effort to sample deterministically"*. A manifest that records `seed: 42` and stops has recorded an intention, not an outcome, and cannot distinguish "same seed, same output" from "same seed, the provider changed something behind the fingerprint".
+
+**What cannot be pinned, and what to do instead.** When the model belongs to someone else, three surfaces sit outside your control: the weights behind an identifier, the serving stack, and the hardware it lands on. The response is not to insist on a determinism you cannot have, but to move the boundary — record the model's outputs at the tool boundary and replay them (the record-and-replay pattern of §6, applied to the provider call). This is the reason §9.8's deterministic surface has to hold even when the core does not.
+
+**The test of a manifest.** Hand the record to someone who was not there, along with the pinned inputs. If they reproduce the decision without asking a question, the manifest is sufficient. If they have to ask what the prompt was, or which index, or when the snapshot was taken, then a layer is missing and the run was never reproducible — it was merely recorded. The same criterion, applied to a banking decision record rather than to a model run, is developed in [ai_llm/deterministic_banking_agents_guide.md](ai_llm/deterministic_banking_agents_guide.md).
+
 ---
 
 ## 10. The Design Decisions: When to Demand Determinism
