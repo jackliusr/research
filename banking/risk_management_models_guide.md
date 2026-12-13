@@ -35,7 +35,7 @@ Each section is written to stand alone: the tables at the end of each section ar
 6. Liquidity Risk: LCR, NSFR, and Cashflow Modelling
 7. Capital Models: Basel I, II, III and the RWA Machine
 8. Stress Testing: CCAR, EBA, MAS and Scenario Design
-9. Model Risk Management: SR 11-7 and the Validation Discipline
+9. Model Risk Management: the Validation Discipline, from SR 11-7 to SR 26-2
 10. Machine Learning in Risk: The New Model Frontier
 11. Worked Example: A PD Model Lifecycle at a Singapore Bank
 12. Summary: The Mathematics of Prudence (One Page)
@@ -86,7 +86,7 @@ Every major model family in this guide has a documented failure mode, and the hi
 - **Rating and correlation models (2007–2008).** The Gaussian-copula models that priced CDO tranches assumed stable, low asset correlations; when housing correlations jumped, senior tranches — rated AAA by models that assumed they could not both default — defaulted en masse. David X. Li's 2000 copula paper became the most infamous formula in finance. The lesson: dependence is the hardest thing to model, and stress tests with correlation breaks (§8) exist because of it.
 - **The 2023 US regional-bank failures.** Silicon Valley Bank and Signature Bank failed after rapid rate rises crushed the market value of their long-duration bond books — a *banking-book* interest-rate and liquidity problem that no VaR number had flagged, because the accounting model (held-to-maturity at amortised cost) and the liquidity model (stable deposits assumed to be sticky) both failed simultaneously. The lesson: models that ignore the *interaction* of risk types — rate risk, liquidity risk, depositor behaviour — miss the failure mode that actually kills banks.
 - **The AMA (2000s–2016).** Operational-risk internal models accumulated complexity while failing to predict crisis losses, ending in the AMA's removal (§5). The lesson: a model whose complexity exceeds its data will eventually be retired by regulators.
-- **Model risk itself (2011–).** SR 11-7 codified what all of the above had in common: the *model* was the risk. From then on, "did the model work?" became a supervised question with an inventory, validators, and consequences.
+- **Model risk itself (2011–2026, re-issued 2026).** SR 11-7 codified what all of the above had in common: the *model* was the risk. From then on, "did the model work?" became a supervised question with an inventory, validators, and consequences. SR 26-2 (17 April 2026) replaced it without changing that premise — see §9.
 
 The casebook has a single moral, which this guide repeats in every section: **models are conditional statements — conditional on data, on assumptions, on regime — and the discipline of risk management is making those conditions explicit, tested, and governed.**
 
@@ -498,11 +498,19 @@ Three design features are worth lifting for any stress-testing programme: (1) **
 
 ---
 
-## 9. Model Risk Management: SR 11-7 and the Validation Discipline
+## 9. Model Risk Management: the Validation Discipline, from SR 11-7 to SR 26-2
 
-Every model in this guide is itself a source of risk. **Model risk** is the risk of adverse consequences from decisions based on models that are incorrect or misused — from a flawed PD that underprices lending, to a VaR that misses the tail, to a stress model that underestimates a crisis. The governing document is **SR 11-7 / OCC 2011-12, "Supervisory Guidance on Model Risk Management"**, issued jointly by the Federal Reserve Board and the OCC on **April 4, 2011** — verified (the OCC published it as Bulletin 2011-12; it replaced the 2000 Model Validation bulletin). SR 11-7's canonical definition: *a model is a quantitative method, system, or approach that applies statistical, economic, financial, or mathematical theories, techniques, and assumptions to process input data into quantitative estimates*. Anything that converts data into numbers used for decisions — a PD scorecard, a VaR engine, an ECL calculator, a stress-test satellite model, even a pricing formula — is in scope.
+Every model in this guide is itself a source of risk. **Model risk** is the risk of adverse consequences from decisions based on models that are incorrect or misused — from a flawed PD that underprices lending, to a VaR that misses the tail, to a stress model that underestimates a crisis.
 
-SR 11-7's core demands, which every bank's model-risk management (MRM) function now institutionalises:
+**The governing guidance changed in April 2026.** From **April 4, 2011** the US framework was **SR 11-7 / OCC 2011-12, "Supervisory Guidance on Model Risk Management"**, issued by the Federal Reserve Board with the OCC (the OCC published it as Bulletin 2011-12, replacing its 2000 model-validation bulletin). On **April 17, 2026** the Board, the OCC and the FDIC jointly issued **SR 26-2, "Revised Guidance on Model Risk Management"**, which **supersedes and replaces both SR 11-7 and SR 21-8** (the 2021 BSA/AML model-risk statement). Verified at source: federalreserve.gov/supervisionreg/srletters/SR2602.htm and its attachment SR2602a1.pdf, read 2026-12-13.
+
+What SR 26-2 changes, in the letter's own terms: it *"reflects supervisory experience and industry feedback accumulated over the past fifteen years, as well as significant advancements in modeling practices"*; it clarifies the principles and **"emphasize[s] a risk-based approach ... tailored to a banking organization's model risk profile and the size and complexity of its operations"**; and it is **"most relevant to banking organizations with over $30 billion in total assets"**, generally not applying below that line. It also states plainly that **"this guidance does not set forth enforceable standards or prescriptive requirements; accordingly, non-compliance with this guidance will not result in supervisory criticism."**
+
+**Two consequences matter for anyone building on this section. First, the vocabulary survived but the definition narrowed.** SR 26-2 defines a model as *"a complex quantitative method, system, or approach that applies statistical, economic, or financial theories to process input data into quantitative estimates"*, and it excludes **"simple arithmetic calculations, such as those found within spreadsheets, as well as deterministic rule-based processes and software where there are no statistical, economic, or financial theories underpinning their design or use."** The word *complex* and the spreadsheet exclusion are new, and they move the boundary: a pricing formula or a calibrated threshold that SR 11-7's broader definition swept in may now argue it is out — which is an argument worth testing rather than accepting, because a threshold derived from data still rests on a theory. **Second, generative and agentic AI are explicitly out of scope.** SR 26-2 footnote 3 states they *"are novel and rapidly evolving. As such, they are not within the scope of this guidance,"* while the principles apply to *"traditional statistical and quantitative models and non-generative, non-agentic AI models."* Out of scope is not ungoverned; it means governed by something else that you have to nominate.
+
+**SR 11-7's vocabulary is still the working language**, and this section keeps using it — conceptual soundness, effective challenge, outcomes analysis — because fifteen years of practice institutionalised it and SR 26-2 carries the same concepts forward. But when a document or supervisor says "SR 11-7" today, it is naming the 2011 guidance, which is no longer in force.
+
+The core demands SR 11-7 established, which SR 26-2 carries forward and which every bank's model-risk management (MRM) function now institutionalises:
 
 - **Model inventory.** Every model registered, classified by risk tier (high/medium/low materiality), with an owner, a developer, and a validator. The inventory is the backbone of MRM — you cannot govern what you cannot list.
 - **Development and documentation.** Models must be built to documented standards: data rationale, assumptions stated and challenged, conceptual soundness argued, and full documentation that a third party can reconstruct the model from.
@@ -510,24 +518,27 @@ SR 11-7's core demands, which every bank's model-risk management (MRM) function 
 - **Effective challenge.** The intellectual spine of the whole regime: decisions must withstand genuine adversarial review, from the model owner up to the board. If challenge is ceremonial, the model risk is unmanaged regardless of how good the mathematics is.
 - **Governance and use.** Models must be used for the purposes they were validated for; a change of use (e.g., a PD model repurposed for pricing) is itself a model-risk event requiring re-validation. The "use test" (from Basel IRB) and SR 11-7's use requirements are the same idea from two directions.
 
-**The regime has matured and is still moving.** BCBS 239 (2013) added the data-governance half (risk data aggregation and reporting — the data the models eat must be lineage-clean; see financial_risk_compliance_systems_guide.md §2.2). IFRS 9 ECL models and stress-test models inherited the same validation discipline. And the industry press reports that the **OCC issued new model-risk guidance in April 2026** replacing the 2011 letter — a 15-year reign ending; the new guidance reportedly steps back from agentic AI while extending expectations for AI/ML models [verify: full content and status of the 2026 OCC guidance — proposed vs final — as of this writing]. For practitioners: SR 11-7's vocabulary (conceptual soundness, effective challenge, outcomes analysis) is still the lingua franca of every model-validation meeting in the world, and it is the template MAS and other non-US supervisors apply to their own examinations of model risk at internationally active banks.
+**The regime has matured, and in April 2026 it was re-issued.** BCBS 239 (2013) added the data-governance half (risk data aggregation and reporting — the data the models eat must be lineage-clean; see financial_risk_compliance_systems_guide.md §2.2). IFRS 9 ECL models and stress-test models inherited the same validation discipline. Then SR 26-2 replaced the 2011 letter — **final, not proposed**, and issued by all three US agencies. The change is one of emphasis rather than abandonment: the concept set is intact, but the guidance is now explicitly proportionate and explicitly non-enforceable. **The practical reading is that materiality, not documentation volume, is now the organising variable.** SR 26-2 makes *model materiality* the product of *model purpose* and *model exposure*, and permits immaterial models to be handled by identification and performance monitoring alone rather than full validation — which is a licence to tier aggressively, and therefore a discipline that has to be governed rather than merely used.
+
+For non-US supervisors, SR 11-7's vocabulary (conceptual soundness, effective challenge, outcomes analysis) remains the lingua franca of model-validation meetings, and non-US regimes commonly draw on the same vocabulary in their own examinations. **That is a statement about vocabulary, not about legal status** — a Singapore bank is governed by MAS expectations, not by a superseded Federal Reserve letter.
 
 ### 9.1 The MRM table
 
 | Instrument | Year | Scope | Key mechanism |
 |---|---|---|---|
-| SR 11-7 / OCC 2011-12 | 2011 | Model risk at US banks (Fed + OCC) | Model inventory, independent validation, effective challenge; defines "model" |
-| OCC 2000-16 (predecessor) | 2000 | Model validation | Replaced by SR 11-7 |
+| **SR 26-2** (Fed + OCC + FDIC) | **2026** (17 April) | Model risk at US banks; most relevant above $30bn total assets | Risk-based, materiality-driven MRM: inventory, independent validation, effective challenge. **Excludes generative and agentic AI** (footnote 3). **Not enforceable** |
+| SR 11-7 / OCC 2011-12 | 2011 | Model risk at US banks (Fed + OCC) | **SUPERSEDED by SR 26-2 on 17 April 2026.** The source of the inventory / validation / effective-challenge vocabulary |
+| SR 21-8 | 2021 | BSA/AML support systems | **SUPERSEDED by SR 26-2.** BSA/AML model risk folded into the revised guidance |
+| OCC 2000-16 (predecessor) | 2000 | Model validation | Replaced by SR 11-7, itself now superseded |
 | BCBS 239 | 2013 | Risk data aggregation & reporting | Data lineage, reconciliation, architecture for risk data |
 | Basel IRB "use test" | 2004 (Basel II) | IRB model usage | Models must drive real risk decisions, not just capital |
 | IFRS 9 / CECL governance | 2018 (IFRS 9 effective) | ECL model oversight | Model-based provisioning under audit scrutiny |
-| MAS model risk expectations | Ongoing | Singapore banks | Applies international MRM expectations via supervision [verify: specific MAS issuance] |
-| OCC guidance refresh | 2026 (reported) | Model risk, incl. AI/ML | Reported replacement/update of SR 11-7 letter [verify: status] |
+| MAS model risk expectations | Ongoing | Singapore banks | Applies international MRM expectations via supervision [unresolved: specific MAS issuance not identified; mas.gov.sg unreachable when checked on 2026-12-13] |
 | EU AI Act | 2024 (in force), 2026+ obligations | AI systems incl. credit scoring | High-risk classification; risk-management systems for AI (see ../technology/ai_llm/ai_governance_bias_redteaming_guide.md) |
 
 ### 9.2 The three lines of defense and the validation organisation
 
-SR 11-7's independence requirements slot into the bank's wider **three lines of defense** structure, and understanding the slotting is essential for anyone building model systems (the workflow features, user roles, and access controls in a model-governance platform all encode it):
+The independence requirements SR 11-7 established - carried forward by SR 26-2 - slot into the bank's wider **three lines of defense** structure, and understanding the slotting is essential for anyone building model systems (the workflow features, user roles, and access controls in a model-governance platform all encode it):
 
 - **First line — the business.** Model owners and developers sit in the business lines (credit, market risk, treasury, finance). They own the model, its data, its use, and the P&L consequences of its use. They are the ones who must satisfy the "use test."
 - **Second line — risk management.** The model-risk management (MRM) function — typically reporting to the CRO — sets the standards (model development policy, validation policy, inventory requirements) and *owns the independent validation function*. Validators must be independent of developers: separate reporting lines, no involvement in model development, compensation not tied to model outcomes. This is the "effective challenge" made organisational. In many banks validation sits as a distinct unit *within* second line (sometimes a dedicated model validation team of quants), precisely so the challenge is real.
@@ -537,7 +548,7 @@ The working machinery inside this structure: **model inventory** (the master reg
 
 ### 9.3 Documentation standards: the model package
 
-SR 11-7's practical heart is the **model package** — the documentation set that makes a model independently reconstructable. The canonical contents, which every validation meeting assumes:
+SR 11-7's practical heart - carried forward into SR 26-2 - is the **model package** — the documentation set that makes a model independently reconstructable. The canonical contents, which every validation meeting assumes:
 
 1. **The model development document** — business purpose and use, population definition, data description (sources, windows, exclusions, quality issues), methodology and its rationale (why logistic vs alternatives), variable selection, parameter estimates, performance results (in-sample and holdout), and stated limitations.
 2. **The data appendix** — definitions (including the default definition), sample construction, data lineage, and the versioned dataset used. An examiner's first test is usually "can I reproduce the development sample from the data warehouse?" — the answer lives here.
@@ -561,7 +572,7 @@ Where ML earns its keep in risk:
 - **Liquidity:** ML for deposit behavioural modelling (core vs volatile splits) and intraday liquidity forecasting.
 - **AML/fraud:** the biggest production win — supervised models on transaction streams, graph-based network analytics, and LLM-assisted SAR narrative drafting (systems in financial_risk_compliance_systems_guide.md §7).
 
-**The governance problem is the story.** Every ML model is still a *model* in the SR 11-7 sense, and the classical validation discipline applies — but ML strains it in five documented ways:
+**The governance problem is the story.** Every ML model is still a *model* in the SR 26-2 sense - which expressly covers "non-generative, non-agentic AI models" - and the classical validation discipline applies — but ML strains it in five documented ways:
 
 1. **Explainability.** Logistic scorecards are intrinsically interpretable (coefficients, WoE); a 500-tree gradient boost is not. Practice has converged on post-hoc explanation (SHAP values, partial dependence plots, LIME) plus inherently interpretable challenger models — and on regulators accepting "explainability at the level of the decision, not the weights."
 2. **Bias and fairness.** Credit models touch protected characteristics indirectly; regulators (and MAS's FEAT principles — Fairness, Ethics, Accountability, Transparency, issued November 2018, with the Veritas industry framework for fairness metrics in credit scoring) demand bias testing and mitigation (see ../technology/ai_llm/ai_governance_bias_redteaming_guide.md).
@@ -694,7 +705,8 @@ The through-line of 50 years of risk modelling: every generation of models is bu
 - **EBA (European Banking Authority)** — EU authority running biennial EU-wide stress tests with common methodology and templates.
 - **MAS (Monetary Authority of Singapore)** — Singapore's central bank and financial regulator; supervisory stress-testing expectations and IRB approvals for Singapore banks.
 - **Stress test** — projection of losses/capital under adverse scenarios (historical, hypothetical, reverse), at the heart of CCAR/DFAST, EBA, MAS, and ICAAP.
-- **SR 11-7 (OCC 2011-12)** — the 2011 Federal Reserve/OCC supervisory guidance on model risk management: inventory, independent validation, effective challenge. (Reported replacement guidance from the OCC in 2026 [verify].)
+- **SR 26-2** — the April 17, 2026 revised Federal Reserve/OCC/FDIC supervisory guidance on model risk management, superseding SR 11-7 and SR 21-8: risk-based and materiality-driven, expressly non-enforceable, excludes generative and agentic AI.
+- **SR 11-7 (OCC 2011-12)** — the 2011 Federal Reserve/OCC supervisory guidance on model risk management: inventory, independent validation, effective challenge. **Superseded by SR 26-2 on 17 April 2026**; its vocabulary remains the industry's working language.
 - **Model risk** — risk of adverse consequences from decisions based on models that are incorrect or misused (SR 11-7).
 - **ML (machine learning)** — data-driven model families (gradient boosting, random forests, neural networks, NLP/LLMs) increasingly applied in risk; governed under the classical validation discipline extended for explainability, bias, drift, and adversarial robustness.
 - **Expected loss (EL)** — see EL above; the provisioning-relevant component of credit loss (IFRS 9 ECL = 12-month or lifetime PD × LGD × EAD).
