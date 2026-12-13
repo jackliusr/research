@@ -349,7 +349,7 @@ In a bank, validation is not optional quality assurance — it is a **regulatory
 
 ### 5.1 Model Risk Management (MRM) and SR 11-7
 
-Model risk is the risk of *adverse consequences from decisions based on incorrect or misused model outputs*. SR 11-7 is the canonical framework for controlling it:
+Model risk is the risk of *adverse consequences from decisions based on incorrect or misused model outputs*. SR 11-7 was the canonical framework for controlling it, and was **superseded on 17 April 2026 by SR 26-2**, issued jointly by the Federal Reserve, the OCC and the FDIC, which carries the same concepts forward with an explicitly risk-based, materiality-driven emphasis (and excludes generative and agentic AI from its scope). The vocabulary below is what validators still use, and the concepts survive the re-issue:
 
 - **Model inventory** — every model (including every LLM used for decisions) is registered, risk-tiered, and lifecycle-managed.
 - **Validation is the second line** — an independent function that performs the effective challenge: conceptual soundness, outcomes analysis, ongoing monitoring (Section 3.4).

@@ -426,9 +426,9 @@ For the evaluation-tooling layer (Ragas/DeepEval/Trulens, eval harness design), 
 
 ## 6. The Banking Angle
 
-### 6.1 SR 11-7 / OCC 2011-12 Model Risk Management
+### 6.1 SR 11-7 / OCC 2011-12 Model Risk Management (now SR 26-2)
 
-**Verified:** **SR 11-7** (Federal Reserve Supervisory Letter, **4 April 2011**) and **OCC Bulletin 2011-12** are the joint US supervisory guidance *Supervisory Guidance on Model Risk Management* (the FDIC adopted the same guidance in 2017). It defines a **model** as a quantitative method/system applying statistical/economic/financial theory to process inputs into estimates for decision-making, and **model risk** as the potential for adverse consequences from decisions based on incorrect or misused model outputs — arising from model *error* (development/implementation) and model *misuse* (inappropriate application).
+**Verified:** **SR 11-7** (Federal Reserve Supervisory Letter, **4 April 2011**) and **OCC Bulletin 2011-12** are the joint US supervisory guidance *Supervisory Guidance on Model Risk Management* (the FDIC adopted the same guidance in 2017). **SR 11-7 was superseded and replaced on 17 April 2026 by SR 26-2**, issued jointly by the Federal Reserve, the OCC and the FDIC, which also supersedes SR 21-8; verified at federalreserve.gov, read 2026-12-13. SR 26-2 keeps the concepts below, makes the approach explicitly risk-based and materiality-driven, states that the guidance is not enforceable, applies generally to banks above $30bn in assets, and excludes generative and agentic AI from scope. SR 11-7 defined a **model** as a quantitative method/system applying statistical/economic/financial theory to process inputs into estimates for decision-making, and **model risk** as the potential for adverse consequences from decisions based on incorrect or misused model outputs — arising from model *error* (development/implementation) and model *misuse* (inappropriate application).
 
 Its three key elements, which every bank-grade AI assessment must map onto:
 
