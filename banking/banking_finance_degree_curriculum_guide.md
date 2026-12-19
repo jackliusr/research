@@ -169,7 +169,7 @@ Three findings follow, and they are the reason this subsection exists:
 3. **EFMD's own page concedes the ranking function.** "Often a prerequisite for entry to rankings" is a statement about the rankings industry, not about teaching. A reader who has been told an accreditation means "teaching at the highest international standards" has been told something the body's own page phrases more modestly: quality review, improvement process, and a label that admits you to the rankings.
 
 The honest summary: **accreditation is a signal about the institution's process. The degree's content is the syllabus. They are different evidence, and only the second is about the graduate.**
----
+
 
 ## 3. The Canonical Year-by-Year Progression
 
@@ -242,7 +242,7 @@ Four places, and each is a structural (not a lecturer-level) failure:
 4. **The data root has no prerequisite slot.** Statistics assumes a dataset. Econometrics assumes a dataset. Risk management assumes a return series. Nothing teaches where the series comes from, what its conventions are, how it is versioned, or what happens when it does not tie. The graph in §3.1 has a node below arithmetic that the syllabus does not draw.
 
 The order is therefore right and incomplete: **a well-sequenced degree maximises the speed at which a student can be delivered to the instruments, and the instruments are the part the bank does not need taught to it.**
----
+
 
 ## 4. The Core Module Map
 
@@ -340,7 +340,7 @@ Two nodes have no module, and they are the thesis in two lines:
 - **The evidence node.** No module has, as its stated subject, the production of a number that will be checked by someone whose job is to check it — the documentation, the reconciliation, the audit trail, the sign-off.
 
 Both are *pre-modules*: they sit below the dependency graph of §3.1 and are assumed by every node in it. A curriculum cannot fix this by adding a lecture to the risk module. It requires a different kind of module — and §8 says which parts of it a degree touches anyway.
----
+
 
 ## 5. The Mathematics the Degree Actually Requires
 
@@ -495,7 +495,7 @@ The syllabus teaches the definition. The bank implements the process. Take each 
 - **Supervision is three pillars; supervision is a dialogue.** The Framework's index describes the **Pillar 2** supervisory review process as ensuring "that banks have adequate capital and liquidity to support all the risks in their business, especially with respect to risks not fully captured by the Pillar 1 process". The syllabus teaches the three pillars. The bank's experience of Pillar 2 is a cycle of submissions, a supervisory letter and a capital plan — a process, with a calendar, an owner and evidence.
 
 The syllabus is not wrong about any of this. It is a *description of the text*, and the text is the part that can be examined in three hours with a pen. **The process is the part that can only be examined by operating it in front of someone who is paid to check.**
----
+
 
 ## 8. What the Degree Under-Teaches
 
@@ -585,7 +585,7 @@ The Certificate in Quantitative Finance is the subject of its own guide ([cqf_cu
 - **The practical consequence for a graduate** is uncomfortable and worth stating plainly: the degree gets you to the **interview**, the credential gets you to the **shortlist**, and neither gets you to the **sign-off**. The sign-off is earned in the first two years of the job, in exactly the eight areas the syllabus cannot mark.
 
 Cross-references: [cfa_program_guide.md](cfa_program_guide.md), [cqf_curriculum_guide.md](cqf_curriculum_guide.md), and for the credential landscape generally, [aml_certifications_exam_content_guide.md](aml_certifications_exam_content_guide.md) — which owns the taxonomy of what a credential can and cannot certify.
----
+
 
 ## 11. The Degree Versus the Job
 
@@ -680,7 +680,7 @@ Read together: the institutions have concluded that the students they want are q
 Many banking jobs are learned on the job. The degree is a **filter**, and in large part a **language course** — it gives the graduate the vocabulary to be trained in, which is not nothing, and it shortens the first year. But a filter is not a preparation, and a vocabulary is not a competence. **The degree is a necessary condition for being hired into many graduate programmes and a sufficient condition for none of the jobs those programmes lead to.**
 
 What this guide declines to do is declare a winner. The signalling argument is strong and incomplete: signals are only useful if the thing signalled correlates with the thing needed, and the correlation is not zero — a graduate who can derive duration is, on average, more useful in a treasury team than one who cannot. The cost argument is strong and incomplete: the fee buys a visa, a cohort and a recruiting channel that the §12 route does not. The quant-shift argument is strong and incomplete: it is evidence about who is admitted, not about who succeeds. **A reader who wants a verdict will not get one here, and should distrust the source that gives them one.**
----
+
 
 ## 14. The Cymbal Bank Worked Example
 
