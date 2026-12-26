@@ -631,13 +631,13 @@ Cymbal Bank's equities desk executes a trade. One event is published. Three diff
 
 ```text
 cymbal/trades/equity/sg/executed/acct4471
-       |      |       |   |    |        |
-       |      |       |   |    |        +-- level 6: account (partition key, and the settlement unit)
-       |      |       |   |    +----------- level 5: lifecycle event (executed | amended | cancelled)
-       |      |       |   +---------------- level 4: market (sg | hk | tokyo)
-       |      |       +-------------------- level 3: asset class (equity | fx | bond)
-       |      +---------------------------- level 2: domain
-       +----------------------------------- level 1: firm namespace
+|      |       |     |    |       |
+|      |       |     |    |       +- level 6: account (partition key, and the settlement unit)
+|      |       |     |    +--------- level 5: lifecycle event (executed | amended | cancelled)
+|      |       |     +-------------- level 4: market (sg | hk | tokyo)
+|      |       +-------------------- level 3: asset class (equity | fx | bond)
+|      +---------------------------- level 2: domain
++----------------------------------- level 1: firm namespace
 ```
 
 Six levels, well inside the documented maximum of 128 levels and 250 bytes (Section 4). The account is deliberately the *last* level so that it can be a partition key and so that a subscription can be written at any granularity above it. `executed` is deliberately a fixed level so that a consumer can exclude amendments and cancellations by not subscribing to them - the routing table does the filtering, and no consumer pays to read and discard.
