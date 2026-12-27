@@ -1,14 +1,14 @@
 # ISO/IEC 38500:2024 — The Standard Read Closely: A Board's Question Book, Not a Board's Decision
 
 > **Author:** Jack Liu Shurui, Solution Architect
-> **Repository:** https://github.com/jackliusr/research · **Series:** Technology Research Guides · **Version:** 1.0 · **Date:** December 2026
+> **Repository:** https://github.com/jackliusr/research · **Series:** Technology Research Guides · **Version:** 1.1 · **Date:** December 2026 — updated 27 December 2026 after the published document preview (iteh.ai sample 81684) was read
 > **Audience:** board and technology-committee members and their company secretaries; CIOs, CTOs and heads of technology risk; internal audit; and the standards-and-policy staff who are asked, usually in one line of a board paper, to confirm that "the bank applies ISO/IEC 38500". It is also for the reader who has been handed the standard's cover page, its CHF 155 price and no more, and wants to know what is inside before buying.
-> **Primary sources read this pass (27 December 2026):** iso.org/standard/81684 for **ISO/IEC 38500:2024** — Edition 3, published 2024-02 (stage 60.60 dated 2024-02-23), 21 pages, CHF 155, ISO/IEC JTC 1/SC 40, ICS 35.020, and its full life-cycle table ✅; iso.org/standard/62816 for **ISO/IEC 38500:2015** — Edition 2, 12 pages, Withdrawn 95.99, and its life cycle ✅; iso.org/standard/51639 for **ISO/IEC 38500:2008** — Edition 1, 15 pages, ISO/IEC JTC 1, ICS 35.080, Withdrawn 95.99 ✅; iso.org/committee/5013818 and its catalogue (iso.org/committee/5013818/x/catalogue/p/1/u/0/w/0/d/0) for **ISO/IEC JTC 1/SC 40** and the whole 3850x family ✅; the individual standard pages for **38501-1:2026** (92237), **TS 38501-2:2026** (92238), **TS 38501:2015** (45263), **TR 38502:2017** (74358), **AWI 38502** (94963), **38503:2022** (75547), **TR 38504:2016** (56638), **38505-1:2017** (56639), **38505-1:2026** (87195), **TS 38505-3:2021** (56643), **38506:2020** (56640), **TS 38508:2024** (82288), **TR 38509:2026** (89911) ✅; iso.org/standard/56641 for **ISO/IEC 38507:2022** and the SC 42 catalogue, which is where it sits ✅; iso.org/standard/65036 and iso.org/committee/6266703 for **ISO 37000:2021** and ISO/TC 309 ✅; **committee.iso.org** (ISO/TC 309's own committee file store) for the slide deck that enumerates ISO 37000's eleven principles and their three categories ✅; a publicly posted copy of the **ISO 37000:2021 content overview** (© ISO 2021), which carries the standard's Table 1 and the three governance outcomes verbatim ✅ (not an ISO-hosted URL; treated as secondary); **store.standards.org.au** for **AS 8015-2005** and **AS/NZS ISO/IEC 38500:2010** ✅; **EUR-Lex** CELEX:32022R2554 (DORA) opened, Article 5 text outside the extracted window — the nine duties are therefore carried on the sibling's ledger and are **not** restated here ✅ (cross-reference ledger); and [it_governance_guide.md](it_governance_guide.md) §5–§6 and §11 as the repository's verified ledger for the SC 40 white paper and DORA ⚠ (cross-reference ledger).
+> **Primary sources read this pass (27 December 2026):** iso.org/standard/81684 for **ISO/IEC 38500:2024** — Edition 3, published 2024-02 (stage 60.60 dated 2024-02-23), 21 pages, CHF 155, ISO/IEC JTC 1/SC 40, ICS 35.020, and its full life-cycle table ✅; iso.org/standard/62816 for **ISO/IEC 38500:2015** — Edition 2, 12 pages, Withdrawn 95.99, and its life cycle ✅; iso.org/standard/51639 for **ISO/IEC 38500:2008** — Edition 1, 15 pages, ISO/IEC JTC 1, ICS 35.080, Withdrawn 95.99 ✅; iso.org/committee/5013818 and its catalogue (iso.org/committee/5013818/x/catalogue/p/1/u/0/w/0/d/0) for **ISO/IEC JTC 1/SC 40** and the whole 3850x family ✅; the individual standard pages for **38501-1:2026** (92237), **TS 38501-2:2026** (92238), **TS 38501:2015** (45263), **TR 38502:2017** (74358), **AWI 38502** (94963), **38503:2022** (75547), **TR 38504:2016** (56638), **38505-1:2017** (56639), **38505-1:2026** (87195), **TS 38505-3:2021** (56643), **38506:2020** (56640), **TS 38508:2024** (82288), **TR 38509:2026** (89911) ✅; iso.org/standard/56641 for **ISO/IEC 38507:2022** and the SC 42 catalogue, which is where it sits ✅; iso.org/standard/65036 and iso.org/committee/6266703 for **ISO 37000:2021** and ISO/TC 309 ✅; **committee.iso.org** (ISO/TC 309's own committee file store) for the slide deck that enumerates ISO 37000's eleven principles and their three categories ✅; the published document preview of **ISO/IEC 38500:2024** distributed by the standards reseller iTeh (**standards.iteh.ai sample 81684**) — contents pp. ii–iv, Foreword p. v, Introduction p. vi, Scope, clause 2, the ten terms of clause 3 and clause 4 to §4.2, read 27 December 2026 ✅ (clauses 5–7 are not in it); a publicly posted copy of the **ISO 37000:2021 content overview** (© ISO 2021), which carries the standard's Table 1 and the three governance outcomes verbatim ✅ (not an ISO-hosted URL; treated as secondary); **store.standards.org.au** for **AS 8015-2005** and **AS/NZS ISO/IEC 38500:2010** ✅; **EUR-Lex** CELEX:32022R2554 (DORA) opened, Article 5 text outside the extracted window — the nine duties are therefore carried on the sibling's ledger and are **not** restated here ✅ (cross-reference ledger); and [it_governance_guide.md](it_governance_guide.md) §5–§6 and §11 as the repository's verified ledger for the SC 40 white paper and DORA ⚠ (cross-reference ledger).
 > **Last Updated:** December 2026
 
 *The deep-dive on one document: ISO/IEC 38500:2024, the six-principle 2015 edition it replaced, the eleven principles it imported from ISO 37000, the eleven other members of its family, and the question the standard exists to put to a board. The discipline — decision rights, committees, delegations, refusals, the regulator's expectations — is owned by [it_governance_guide.md](it_governance_guide.md); the service-management discipline by [operational_support_frameworks_guide.md](operational_support_frameworks_guide.md); the security framework estate by [cybersecurity_governance_frameworks_guide.md](cybersecurity_governance_frameworks_guide.md). None of that is re-taught here. What this guide does is read the standard as a document: where it came from, what it says, what it does not require, who it is now addressed to, and why a 21-page document priced at CHF 155 cannot be failed by anyone.*
 
-**Scope note on verification.** Every edition, date, page count, price, committee, title, stage and principle name below carries a mark. ✅ means read at the issuing body's own page (iso.org, committee.iso.org, the Standards Australia store) or in a statutory text in this pass (27 December 2026). ⚠ means plausible, widely documented, and **not** primary-verified in this pass; ⚠ with a "cross-reference ledger" note means carried on a named sibling's verified ledger and not re-read here. ❌ means contradicted — one claim in this guide is contradicted (§9.5) and is marked as such. There is exactly one institution in any example — **Cymbal Bank** — and it is fictional and illustrative. No real bank appears in an example, no vendor is ranked, and no framework is called best. Nothing below reports a statistic that this pass did not read somewhere it can name. Where the paywall at CHF 155 blocked the text, the guide says so rather than filling the gap from memory; the eleven principle names in §6 are carried from ISO 37000's own committee material and labelled as such, not presented as a reading of 38500:2024's clause text.
+**Scope note on verification.** Every edition, date, page count, price, committee, title, stage and principle name below carries a mark. ✅ means read at the issuing body's own page (iso.org, committee.iso.org, the Standards Australia store), in a statutory text, or in the published document preview of the standard (iteh.ai sample 81684) in this pass (27 December 2026). ⚠ means plausible, widely documented, and **not** primary-verified in this pass; ⚠ with a "cross-reference ledger" note means carried on a named sibling's verified ledger and not re-read here. ❌ means contradicted — one claim in this guide is contradicted (§9.5) and is marked as such. There is exactly one institution in any example — **Cymbal Bank** — and it is fictional and illustrative. No real bank appears in an example, no vendor is ranked, and no framework is called best. Nothing below reports a statistic that this pass did not read somewhere it can name. Where the paywall at CHF 155 blocked the text, the guide says so rather than filling the gap from memory. The preview (§2.3) closed most of that gap: the clause map, the ten terms, the three outcomes, the eleven principle names and order, the four model elements and the six framework elements are now read from the standard itself; the wording of the eleven principle statements, and of the subclauses under clauses 5–7, is still carried from ISO 37000's own committee material and labelled as such (§6.1).
 
 ---
 
@@ -20,7 +20,7 @@
 4. [The 2015 Edition: Six Principles and the Model Most Board Papers Cite](#4-the-2015-edition-six-principles-and-the-model-most-board-papers-cite)
 5. [The 2024 Revision: What the Committee Says Changed](#5-the-2024-revision-what-the-committee-says-changed)
 6. [The Eleven Principles: What Was Verified and What Was Not](#6-the-eleven-principles-what-was-verified-and-what-was-not)
-7. [The Model: Evaluate, Direct and Monitor and the Element Added](#7-the-model-evaluate-direct-and-monitor-and-the-element-added)
+7. [The Model: Engage Stakeholders, Evaluate, Direct, Monitor](#7-the-model-engage-stakeholders-evaluate-direct-monitor)
 8. [What the Standard Does Not Require](#8-what-the-standard-does-not-require)
 9. [The Family: 3850x and Its Neighbours](#9-the-family-3850x-and-its-neighbours)
 10. [38500 against COBIT and against DORA Article 5](#10-38500-against-cobit-and-against-dora-article-5)
@@ -65,18 +65,18 @@ This guide owns **the standard**: the document, its lineage, its principles, its
 Three parts, each separately testable, each tested in this guide:
 
 1. **A principles standard cannot be failed.** Tested against the ISO catalogue's own contents in §8 and §9: there is no certification-requirements standard in the 3850x family, an explicit "not intended or appropriate for certification purposes" disclaimer in the newest sibling, and — the strongest piece of evidence — a Technical Report whose entire subject is how to write a principles-based standard, to which one family member declares itself conformant.
-2. **There is no new advice; the addressee changed.** Tested in §5 and §6: the committee's own summary says the revision "adopted the principles within ISO 37000", moved from six principles to eleven, added an element to the model, and shifted the focus from the governing body to the organisation.
+2. **There is no new advice; the addressee changed.** Tested in §5, §6 and §7: the standard's own Foreword says the principles were "elaborated" and aligned to ISO 37000's, that the model was "updated to include 'engage stakeholders'" and that the framework was "updated from ISO/IEC TR 38502"; its Introduction says it "is addressed primarily to the governing body but recognizes that governance occurs throughout the organization"; and its contents lists eleven principles in ISO 37000's order and a model of four elements.
 3. **It produces alignment as a substitute for decisions.** Tested against what a board minute can actually record (§11, §15) and against the statutory alternative that does produce fail-able duties (§10).
 
 And §14 puts the strongest form of the case **against** this thesis and does not pick a winner.
 
 ### 1.4 The Document, for Someone Who Has Never Seen It
 
-One paragraph, assembled from the catalogue abstract and the committee's own summary because the text is paywalled and this pass did not buy it: **ISO/IEC 38500:2024** is a 21-page international standard, published on **23 February 2024**, priced **CHF 155**, titled *Information technology — Governance of IT for the organization*, and prepared by subcommittee **ISO/IEC JTC 1/SC 40**, whose title is "IT service management and IT governance" ✅. It "provides guiding principles for members of governing bodies of organizations and those that support them on the effective, efficient and acceptable use of information technology (IT) within their organizations" ✅. It is applicable to the governance of the organisation's current and future use of IT, and to the governance of IT as a domain of the governance of organisations ✅. It sets out **eleven principles**, adopted — per the committee's own white paper — from **ISO 37000**, the international guidance on the governance of organisations ⚠ (cross-reference ledger; the adoption is corroborated for the count by ISO/IEC TS 38501-2:2026's abstract, §6.1 ✅). It carries a **model** whose elements are to evaluate, direct and monitor, to which 2024 added "engage stakeholders" ⚠. It enumerates **six elements of a governance framework**: direction, capability, policy, delegation, performance, accountability ⚠. It states, in the committee's summary, that governance is "exercised throughout the organization" ⚠. It contains **no requirements** in the certification sense, no controls, no metrics, no maturity method and no audit procedure (§8). Its 2015 predecessor was withdrawn on the same day it was published ✅. If you have read one sentence of it before this guide, you have read the abstract.
+One paragraph, assembled from the catalogue abstract and — since 27 December 2026 — from the standard's own front matter read in the published preview (§2.3): **ISO/IEC 38500:2024** is a 21-page international standard, published on **23 February 2024**, priced **CHF 155**, titled *Information technology — Governance of IT for the organization*, and prepared by subcommittee **ISO/IEC JTC 1/SC 40**, whose title is "IT service management and IT governance" ✅. It "provides guiding principles for members of governing bodies of organizations and those that support them on the effective, efficient and acceptable use of information technology (IT) within their organizations" ✅ — the Scope clause word for word, and its one normative reference is **ISO 37000** ✅. It defines **ten terms** (§2.3.1), then states **three governance outcomes** — effective performance, responsible stewardship, ethical behaviour — and then its **eleven principles**, which the contents lists at 5.2–5.12 in ISO 37000's order and with ISO 37000's names ✅: purpose, value generation, strategy, oversight, accountability, stakeholder engagement, leadership, data and decisions, risk governance, social responsibility, viability and performance over time. Each principle is a three-part unit — statement, governance implications for use of IT, outcomes — of which only the names were readable. It carries a **model** whose four elements are engage stakeholders, evaluate, direct and monitor ✅ (§7.1) and a **framework** of **six elements**: direction, capability, policy, delegation, performance, accountability ✅ — both imported from ISO/IEC TR 38502, per the Foreword (§5.1). It says, in its Introduction, that it "is addressed primarily to the governing body but recognizes that governance occurs throughout the organization" ✅. It contains **no requirements** in the certification sense, no controls, no metrics, no maturity method, no annex and no audit procedure (§8). Its 2015 predecessor was withdrawn on the same day it was published ✅. If you have read one sentence of it before this guide, you have read the abstract.
 
 ### 1.5 What This Guide Does Not Do
 
-- It does not summarise the *content* of the eleven principles' clause text, because that text is behind the paywall and this pass will not invent it (§6).
+- It does not summarise the *content* of the eleven principles' clause text, because that text is behind the paywall and this pass will not invent it (§6). What it does quote is the part it could read: the Foreword, the Introduction, the ten terms and clause 4 (§2.3).
 - It does not re-teach COBIT, ITIL, TOGAF or DORA's duties (§1.2).
 - It does not recommend adoption, and it does not say a board should or should not buy the standard. It says what the standard is for, and what a board gets for CHF 155, and what it still has to write itself.
 - It does not commit, push, or amend any sibling. The link conventions of `technology/` hold throughout: siblings are plain filenames, `data/` is `data/…`, `architecture/` is `architecture/…`, `ai_llm/` is `ai_llm/…`, and other series are `../banking/…` or `../management/…`.
@@ -118,18 +118,88 @@ Verbatim from the catalogue page ✅:
 > — all organizations, including public and private companies, government entities, and not-for-profit organizations;
 > — organizations of all sizes, from the smallest to the largest, regardless of the extent of their use of IT."
 
-Four things are in that abstract and two are not. **In:** "guiding principles" (not requirements); the addressee ("members of governing bodies … and those that support them"); the scope (current and future use of IT; IT as a domain of organisational governance); and universality (all organisations, all sizes). **Not in:** any mention of the number of principles, the model, the framework elements, or the eleven names. Everything in §5 and §6 of this guide that goes beyond this abstract comes from the committee's summary or from ISO 37000, and is marked accordingly.
+Four things are in that abstract and two are not. **In:** "guiding principles" (not requirements); the addressee ("members of governing bodies … and those that support them"); the scope (current and future use of IT; IT as a domain of organisational governance); and universality (all organisations, all sizes). **Not in:** any mention of the number of principles, the model, the framework elements, or the eleven names.
 
-### 2.3 The Scope and Structure the Catalogue Page Shows
+**The abstract is not a summary: it is clause 1 word for word** ✅ — read in the published preview (§2.3), the Scope clause carries the same two paragraphs and the same four bullets, in the same order. What the catalogue page shows, therefore, is the whole of the standard's scoping and nothing of its content.
 
-The catalogue page states the scope in the two bullets above and the audience in the two below. It does **not** show the normative references, the terms and definitions, the clause or annex structure, or a preview of any page: the ISO Online Browsing Platform (OBP) link on the page returned **HTTP 403** to this pass (www.iso.org/obp, 38500:2024 English view) ✅ — the block is recorded, not worked around. The only structural facts about 38500:2024's interior that this pass could verify at a primary source are these:
+### 2.3 The Structure, Read From the Published Preview
 
-- The standard **lists eleven principles**. Verified not from 38500's own page but from the abstract of its implementation sibling, ISO/IEC TS 38501-2:2026, which states that it "provides sample governance of IT characteristics **for each of the 11 principles listed in ISO/IEC 38500** (see Annex A)" ✅ (iso.org/standard/92238). That is the cleanest primary confirmation available this pass that the count is eleven and that the standard enumerates them.
-- The standard **has a model**. Verified from the abstract of ISO/IEC TS 38508:2024, which describes guiding governing bodies "to **evaluate, direct and monitor** the introduction and use of a digital service platform, **applying the governance principles of ISO/IEC 38500**" ✅ (iso.org/standard/82288).
-- The standard **is used as the reference point** by the reissued data standard: ISO/IEC 38505-1:2026 (Edition 2, published 2026-08-20) applies "the governance principles and model of ISO/IEC 38500 to the governance of data" ✅ (iso.org/standard/87195).
-- The standard **has no normative references visible** from the catalogue, and this guide will not assert that it has none. ISO/IEC 38500:2024's own bibliography is inside the paywall.
+The catalogue page states the scope and the audience and nothing else: no normative references, no terms, no clause map, no preview. The ISO Online Browsing Platform link on the page returned **HTTP 403** ✅. What closed most of that gap is a **document preview of the standard in circulation** — the publisher-sample PDF distributed by the standards reseller iTeh (`standards.iteh.ai`, sample 81684 for this edition), read on 27 December 2026 ✅. It carries the front matter — contents (pp. ii–iv), **Foreword** (p. v), **Introduction** (p. vi) — and pages 1 to 4: clause 1 Scope, clause 2 Normative references, clause 3 Terms and definitions (3.1–3.10), and clause 4 *Good governance of IT* down to §4.2. It stops at the opening paragraph of §4.2 — Table 1, which the paragraph introduces, is not shown — and **the text of clauses 5, 6 and 7 is not in it**. Those clauses are readable only as contents entries, which is enough to establish their headings, their numbering and their order.
 
-**What the paywall blocked, itemised.** (a) The clause structure and numbering; (b) the normative references clause (if any) and the terms and definitions; (c) the eleven principle names, statements and rationale as 38500 words them; (d) the model diagram and the element wording; (e) the six framework elements' definitions; (f) any annexes; (g) whether the text addresses governing-body competence. Each of (a)–(g) is listed again in §17. This guide cites clause numbers of ISO 37000 — not of 38500 — because those are the ones it could read.
+| Clause | Title | Subclauses as the contents lists them | Page |
+| --- | --- | --- | --- |
+| **1** | Scope | — | 1 |
+| **2** | Normative references | **ISO 37000, *Governance of organizations — Guidance*** — and nothing else | 1 |
+| **3** | Terms and definitions | 3.1–3.10 (§2.3.1) | 1 |
+| **4** | Good governance of IT | 4.1 Outcomes of good governance of IT (4.1.1 Overview · 4.1.2 Effective performance · 4.1.3 Responsible stewardship · 4.1.4 Ethical behaviour) · 4.2 Principles, model and framework | 3 |
+| **5** | Principles for the governance of IT | 5.1 Overview · **5.2 Purpose · 5.3 Value generation · 5.4 Strategy · 5.5 Oversight · 5.6 Accountability · 5.7 Stakeholder engagement · 5.8 Leadership · 5.9 Data and decisions · 5.10 Risk governance · 5.11 Social responsibility · 5.12 Viability and performance over time** — each with three subclauses: *x.1 Principle*, *x.2 Governance implications for use of IT*, *x.3 Outcomes* | 5 |
+| **6** | Model for the governance of IT | 6.1 Introduction · 6.2 Governance of IT practice (**6.2.1 Engage stakeholders · 6.2.2 Evaluate · 6.2.3 Direct · 6.2.4 Monitor**) · 6.3 Management of IT practice · 6.4 Framework for the governance of IT | 14 |
+| **7** | Framework for the governance of IT | 7.1 General · 7.2 Elements of the framework (7.2.1 General · **7.2.2 Direction · 7.2.3 Capability · 7.2.4 Policy · 7.2.5 Delegation · 7.2.6 Performance · 7.2.7 Accountability**) | 16 |
+| **—** | Bibliography | — | 21 |
+
+Five things read off that map, before a line of the clause text is read:
+
+1. **The eleven names and their order are 38500:2024's own** ✅ — not an inference from ISO 37000. The contents lists them at 5.2–5.12, in the same order as ISO 37000's clauses 6.1–6.11 (§6.2). What is still unread is how 38500:2024 *words* each one; the name is the standard's, the sentence is still ISO 37000's (§6.1).
+2. **Every principle carries the same three-part structure** — a statement, its governance implications for the use of IT, and its outcomes. A principle in this standard is not a paragraph; it is a three-cell unit.
+3. **The model's order is the change**: Engage stakeholders (6.2.1) comes *first*, then Evaluate, Direct, Monitor (6.2.2–6.2.4) ✅.
+4. **Governance and management are two clauses** — 6.2 "Governance of IT practice" and 6.3 "Management of IT practice" — the standard's own governance/management split, placed inside the model clause rather than argued in an annex.
+5. **There are no annexes.** The contents runs from 7.2.7 straight to the Bibliography on p. 21. Whatever else is true of this edition, it has no appendix for the questions a reader would want answered.
+
+**What the preview closed, and what it did not.** Closed ✅: the clause structure and numbering; the normative reference (ISO 37000, and only ISO 37000); the ten defined terms (§2.3.1); the three governance outcomes and their content (§2.3.3); the eleven principle names and order; the model's four elements and their order; the six framework elements by name; the Foreword's list of the three main changes (§5.1); and the Introduction's statement of who the standard is addressed to (§2.3.2). **Still behind the paywall ⚠:** the text of clauses 5 to 7.2.7 — the wording of the eleven principle statements, every *Governance implications for use of IT* and *Outcomes* subclause, and the definitions of the six framework elements. This guide quotes none of them, and cites ISO 37000's clause numbers for the principle statements for exactly that reason.
+
+### 2.3.1 The Ten Defined Terms, Quoted
+
+Clause 3 defines ten terms. All ten, verbatim ✅ (preview pp. 1–2):
+
+| § | Term | Definition (verbatim) | What the wording carries |
+| --- | --- | --- | --- |
+| 3.1 | **direct** | "communicate desired purposes and outcomes" | A transmission verb — and the Note adds that management "can" set objectives, strategies and policies if authority has been delegated |
+| 3.2 | **evaluate** | "consider and make informed judgements" | "Judgements", not measurements |
+| 3.3 | **governance** | "human-based system comprising directing, overseeing and accountability" | A **system** made of people; three nouns, one of them not a verb |
+| 3.4 | **governance of IT** | "system by which the current and future use of IT is governed" | Note 1: "a component or a domain of governance of organizations". Note 2 lists the synonyms: corporate, enterprise and organizational governance of IT |
+| 3.5 | **information technology (IT)** | "resources used to acquire, process, store and disseminate information or data" | The Note extends "resources" to sensors, software, cloud computing and other software-based services |
+| 3.6 | **investment** | "allocation of resources to achieve defined objectives and other benefits" | — |
+| 3.7 | **management** | "fulfilment of the organization's objectives within the authority and accountability established by governance" | Management is defined **by its boundary**: authority and accountability are set by governance. This is the governance/management distinction in one line |
+| 3.8 | **monitor** | "review as a basis for appropriate decisions and adjustments" | The Note adds "reviewing compliance with relevant legislation, regulations and organizational policies" |
+| 3.9 | **use of IT** | "planning, design, development, deployment, operation, management and application of IT to fulfil business objectives and create value for the organization" | The Note: "the use of IT includes both the demand for, and the supply of, IT" |
+| 3.10 | **digital capability** | "IT to enable or support a service, product or process of the organization" | The newest term in the list; it does not appear in the 2015 edition's vocabulary as this guide could read it |
+
+Three of the ten are worth pausing on. **3.3 defines governance as a "human-based system"** — the phrase is unusual in a standards glossary and it is the definition this guide's thesis leans on: a *human* system is one that can produce a minute without a decision. **3.7 defines management only by subordination** — "within the authority and accountability established by governance" — which is the cleanest statement in the family of where the line lies. And **3.4's Note 2** settles a question a reader may have about the title: "corporate governance of IT", "enterprise governance of IT" and "organizational governance of IT" are declared equivalents of the phrase the standard uses.
+
+### 2.3.2 The Introduction, Quoted: Three Tools and One Sentence
+
+Two passages of the Introduction (p. vi) do work that no catalogue abstract does. First, the **three tools**:
+
+> "It utilizes three tools for the governing body and associated governance and management practices to achieve good governance of IT:
+> 1) Principles for the governance of IT — applying these principles to the responsible and strategic use of IT can lead to an organization that is more agile and adaptive.
+> 2) Model for the governance of IT — the model shows the main governance tasks and interactions throughout the organization, leading to a clarity of decision-making and responsibilities for all aspects of the use of IT.
+> 3) Framework for the governance of IT — the framework describes the elements through which the organization's governance of IT arrangements operate, which helps to ensure the critical actions of governance are considered and applied to the use of IT by the organization." ✅
+
+And, two paragraphs earlier: **"This document provides principle-based guidelines and therefore does not include specific implementation detail."** ✅ That is the standard's own statement, in the standard, that it is not an implementation document — not an inference from the abstract's word "guiding".
+
+Second, the **addressee sentence** — the line on which §5 of this guide rests:
+
+> "This document is addressed primarily to the governing body but recognizes that governance occurs throughout the organization. It therefore provides guidance on the practice of governance of IT across the organization including the interaction and collaboration of all personnel, regardless of their job description." ✅
+
+Read it against its own verb: the document is "addressed primarily to the governing body" *and* "recognizes that governance occurs throughout the organization". It does not say governance is *exercised* by everyone; it says the *practice* extends across the organisation "including the interaction and collaboration of all personnel, regardless of their job description". The 2024 claim survives, and the wording is more careful than the white paper's summary of it (§5.2).
+
+The Introduction also places the document: "As the governance of IT is a domain of the governance of organizations, this document aligns to ISO 37000 and its principles of governance", and adds that it "can be used independently or to upgrade current governance based on the previous edition of ISO/IEC 38500" ✅.
+
+### 2.3.3 Clause 4: the Three Outcomes in 38500's Own Words
+
+Clause 4 (*Good governance of IT*, pp. 3–4) is the part of the standard that most readers do not reach, and it is the only place where 38500:2024 states what good governance is *for* — before any principle is named. Its opening sentence is the one the thesis leans on:
+
+> "While the governing body retains ultimate accountability for the whole organization, the practice of governance of IT can occur throughout the organization." ✅ (§4.1.1)
+
+And the scope of the subject, one paragraph later: the governance of IT "is applied broadly to the use of information technology including emerging technology, data and digital capabilities" ✅ — the phrase "data and digital capabilities" appears in the *scope of the subject*, not only in a title. The clause then defines the three outcomes (§4.1.2–4.1.4) in terms that are 38500's own and are not the ISO 37000 wording quoted in §5.3:
+
+- **Effective performance** — "determined by the governing body and its understanding of the organization's context and stakeholder expectations", and measurable, says the standard, "by evaluating the following points": alignment of digital capabilities to the fulfilment of purpose; appropriate investment in IT "including degree of digitalization and innovation"; "appropriate value extraction from resources", including data, digital services and "the people creating, maintaining and using the digital capabilities"; "the linkage between data costs and how data use delivers better decision-making"; and "the degree to which digital capabilities are delivering agility and adaptability". ✅
+- **Responsible stewardship** — expectations "can include" ensuring "that automated decisions are reasonable and justified (see **ISO/IEC 38507**)", protecting and using stakeholder data appropriately, "ensuring the security and resilience of the digital capabilities and data", "demonstrating appropriate risk governance, duty of care and good decision-making", and "adapting to the changing stakeholder requirements of transparency, explainability and impact assessments". ✅
+- **Ethical behaviour** — expectations "can include" "consideration of IT asset ownership and data rights and obligations", access and rights of use, "consideration of social and environmental issues", confidentiality, "integrity and transparency in fulfilling obligations and commitments", and "compliance to regulations". ✅
+
+Two things in that clause are worth carrying forward into §6. **The phrase "including human behaviour" survives the revision** — it appears in §4.1.4, in the sentence that says expectations are stated "to ensure that use remains within these parameters (including human behaviour)". It is no longer a principle; it is a parenthesis inside *Ethical behaviour*. ✅ And **clause 4 cites ISO/IEC 38507:2022** — the SC 42 standard on AI governance — by name, in §4.1.3, for automated decisions. 38500:2024 does not write its own AI clause; it points at a sibling held by another committee (§9.2). ✅
+
+What clause 4 does **not** contain is equally verifiable from the preview: no metric, no threshold, no maturity level, no assessment and no control objective ✅. The word "shall" appears on pages 1–4 only in the Foreword's boilerplate about patents. The claim in §8.3 is now a reading, not an inference from an abstract.
 
 ### 2.4 The Development Timeline, Which Is on the Record
 
@@ -259,11 +329,28 @@ A bank that adopted 38500 in 2017 was buying a **package**, because the family w
 
 ## 5. The 2024 Revision: What the Committee Says Changed
 
-### 5.1 What This Section Can and Cannot Do
+### 5.1 The Standard's Own Account: the Foreword's Three Changes
 
-The primary account of what changed between the two editions is the **ISO/IEC JTC 1/SC 40 white paper on the differences between ISO/IEC 38500:2015 and ISO/IEC 38500:2024**. The sibling read it in this pass and its §5.3–§5.4 carries the claims ([it_governance_guide.md](it_governance_guide.md) §5.3) ✅. **This pass could not re-read the white paper.** It is not linked from the SC 40 committee page as retrieved ✅; the ISO committee file-store paths tried returned HTTP 400/404; and web search returned no results for the phrase and no URL for the document (three queries, 27 December 2026). The claims below are therefore carried **on the sibling's ledger and marked ⚠ (cross-reference ledger)**. They are not presented as this pass's own reading, and the white paper's own wording is not reprinted here — a quote this pass could not see is a quote this pass will not print.
+The primary account of what changed between the two editions is now the **Foreword of the 2024 edition itself** (p. v), read in the published preview ✅ (iteh.ai sample 81684, 27 December 2026). It is short enough to quote in full:
 
-What this pass **could** do is corroborate the two structural claims that other ISO documents expose, and those are marked ✅ where they are:
+> "This third edition cancels and replaces the second edition (ISO/IEC 38500:2015), which has been technically revised.
+>
+> The main changes are as follows:
+> — the principles for governance of IT and alignment to the principles of governance in ISO 37000 have been elaborated;
+> — the model has been updated to include "engage stakeholders";
+> — a framework for the governance of IT has been updated from ISO/IEC TR 38502." ✅
+
+The Foreword also names the authoring body: the document "was prepared by Joint Technical Committee ISO/IEC JTC 1, Information technology, Subcommittee SC 40, IT service management and IT governance" ✅.
+
+Read those three lines as a committee's statement, because they are the whole of it:
+
+- **"Elaborated", not "replaced".** The principles were worked up and aligned to ISO 37000's. The foreword does not say the 2015 six were abolished — and it does not say what became of *acquisition*, *conformance* or *responsibility* either (§6.4, §2.3.3 for "human behaviour").
+- **The model change is stated exactly**: "updated to include 'engage stakeholders'". Nothing about its position — which the contents page supplies (§2.3): 6.2.1, first.
+- **A third change the white paper's summary does not lead with**: **the framework was "updated from ISO/IEC TR 38502"** — the six-element framework the standard now carries is imported from the Technical Report, not written afresh. §5.4's table is therefore the standard's own element names, confirmed at 7.2.2–7.2.7 (§2.3) ✅.
+
+What the foreword does **not** contain: no sentence "six principles to eleven", and nothing about the addressee. Those two statements come from the white paper (§5.2) and, for the addressee, from the standard's own Introduction, which is quoted at §2.3.2 ✅.
+
+Corroboration from other documents, kept because each is checkable independently of the preview:
 
 | Corroboration available at a primary source this pass | Mark |
 | --- | --- |
@@ -275,15 +362,15 @@ What this pass **could** do is corroborate the two structural claims that other 
 
 ### 5.2 The Claims, as the Committee Put Them, on the Sibling's Ledger
 
-⚠ Cross-reference ledger — [it_governance_guide.md](it_governance_guide.md) §5.3, which read the white paper this pass. Five claims:
+⚠ Cross-reference ledger — [it_governance_guide.md](it_governance_guide.md) §5.3, which read the SC 40 white paper on the differences between the two editions. **This pass still could not re-read that white paper** (not linked from the committee page as retrieved; committee file-store paths 400/404; three web queries empty), so its wording stays on the sibling's ledger. Five claims, each now set against what the standard's own pages say:
 
-1. **Why the revision happened**: since the initial publication "there have been significant changes in information technology, which have affected not only information and technology but also the pace and scope of organizational change", impacting "the structure and operations of organizations, stakeholder expectations and therefore the governance requirements".
-2. **Alignment**: 38500:2024 "is now aligned with ISO 37000 Organizational governance", and explains the implications for the governance of IT of ISO 37000's **three outcomes**.
-3. **The count**: "38500:2024 has now adopted the principles within ISO 37000 with guidance on how they apply to the Governance of IT … This change results in a move from six principles to eleven".
-4. **The model**: the "more noticeable change" was the addition of **"engage stakeholders"** as an element.
-5. **The addressee**: "Rather than primarily addressing the exercise of Governance by governing bodies, the new guidance stresses that **governance is exercised throughout the organization**, with management operating within the framework defined by the governing body".
+1. **Why the revision happened**: since the initial publication "there have been significant changes in information technology, which have affected not only information and technology but also the pace and scope of organizational change", impacting "the structure and operations of organizations, stakeholder expectations and therefore the governance requirements". — ⚠ white paper only; the standard's Introduction gives a shorter version in its own words ("The growing threat of cybersecurity and risks emanating from emerging technologies increases this focus") ✅.
+2. **Alignment**: 38500:2024 "is now aligned with ISO 37000 Organizational governance", and explains the implications for the governance of IT of ISO 37000's **three outcomes**. — ✅ now also the standard's own words: "As the governance of IT is a domain of the governance of organizations, this document aligns to ISO 37000 and its principles of governance" (Introduction; §2.3.2), and the Foreword's first change bullet.
+3. **The count**: "38500:2024 has now adopted the principles within ISO 37000 with guidance on how they apply to the Governance of IT … This change results in a move from six principles to eleven". — ✅ for the eleven (contents 5.2–5.12, in ISO 37000's order); ⚠ for "six" as the 2015 count, which this pass still carries on the sibling's ledger (the 2015 text was not read).
+4. **The model**: the "more noticeable change" was the addition of **"engage stakeholders"** as an element. — ✅ now the Foreword's own words, verbatim (§5.1), and the contents (6.2.1).
+5. **The addressee**: "Rather than primarily addressing the exercise of Governance by governing bodies, the new guidance stresses that **governance is exercised throughout the organization**, with management operating within the framework defined by the governing body". — ✅ now corroborated by the standard itself, with a careful wording: "addressed primarily to the governing body but recognizes that governance occurs throughout the organization" (Introduction; §2.3.2). The white paper's stronger verb ("exercised") is the white paper's.
 
-Number 3 is the load-bearing claim for the thesis and it is the one corroborated at a primary source ✅ (§5.1). Number 5 is the claim that changes what the document *is*, and it is the one for which no independent corroboration was found this pass ⚠.
+Number 3 is the load-bearing claim for the thesis and it is the one corroborated at a primary source ✅ (§5.1). Number 5 is the claim that changes what the document *is*, and it is now verified at the standard's own page — with "occurs" where the white paper said "exercised".
 
 ### 5.3 The Three Outcomes, Verified at Source
 
@@ -299,16 +386,18 @@ Read that third outcome's last sub-item again: **"competence and probity in the 
 
 ### 5.4 The Six Framework Elements
 
-The white paper enumerates **six elements of a governance framework** ⚠ (cross-reference ledger). The names are the white paper's; the sibling's §5.4 carries its quoted wording, which is not reprinted here because this pass could not re-read the page. The question column is **this guide's construction**, not the white paper's.
+The Foreword states that "a framework for the governance of IT has been updated from ISO/IEC TR 38502" ✅ — the framework is imported from the Technical Report. The contents of clause 7 lists the elements at **7.2.2 to 7.2.7**, in this order and with these names, so the names are now the standard's own ✅ (preview p. iv, §2.3):
 
-| Element (white paper) ⚠ | The question this guide would put to a board | Where a bank's evidence usually fails |
+| Element (38500:2024 §) ✅ | The question this guide would put to a board | Where a bank's evidence usually fails |
 | --- | --- | --- |
-| **Direction** | What did we direct this year, and against which goal? | A direction with no date and no addressee |
-| **Capability** | Can the organisation actually do the thing it has directed? | Capability asserted from a headcount chart |
-| **Policy** | Which policies encode our decisions, and which encode somebody's preference? | Policy with no approval minute |
-| **Delegation** | Who holds which right, up to what limit, and where is it written? | The schedule does not exist, or is not reviewed |
-| **Performance** | Who measures, and do they deliver the thing measured? | The measurement comes from the supplier |
-| **Accountability** | Who answers when it fails, and can the answer be evidenced? | Accountability named to a committee, not a person |
+| **Direction** (7.2.2) | What did we direct this year, and against which goal? | A direction with no date and no addressee |
+| **Capability** (7.2.3) | Can the organisation actually do the thing it has directed? | Capability asserted from a headcount chart |
+| **Policy** (7.2.4) | Which policies encode our decisions, and which encode somebody's preference? | Policy with no approval minute |
+| **Delegation** (7.2.5) | Who holds which right, up to what limit, and where is it written? | The schedule does not exist, or is not reviewed |
+| **Performance** (7.2.6) | Who measures, and do they deliver the thing measured? | The measurement comes from the supplier |
+| **Accountability** (7.2.7) | Who answers when it fails, and can the answer be evidenced? | Accountability named to a committee, not a person |
+
+The **wording** of each element's subclause (7.2.2–7.2.7) is in the text the preview does not carry, and the question column is **this guide's construction**, not the standard's. What is verified is the count, the six names and their order. The sibling's §5.4 carries the white paper's quoted wording of the same six ⚠ (cross-reference ledger).
 
 **Delegation is the element a self-assessment skips**, and the reason is structural: it is the only one of the six that requires an artefact — a schedule with a limit and a review date. The other five can be answered with a sentence. That is the join between this guide, §8, and [it_governance_guide.md](it_governance_guide.md) §8's delegation schedule.
 
@@ -317,7 +406,7 @@ The white paper enumerates **six elements of a governance framework** ⚠ (cross
 This is the part a reader who has been told "the standard was revised" never hears:
 
 - **The title, the committee, the ICS code and the price band.** Title unchanged since 2015 ✅; SC 40 unchanged ✅; ICS 35.020 unchanged ✅; 21 pages at CHF 155 ✅ against 12 pages at an unpublished 2015 price.
-- **The status of guidance.** "Guiding principles" in 2015 ✅, "guiding principles" in 2024 ✅. No "requirements", no "shall" claimed in either abstract.
+- **The status of guidance.** "Guiding principles" in 2015 ✅, "guiding principles" in 2024 ✅. No "requirements", no "shall" claimed in either abstract — and the readable text of clauses 1–4 contains no "shall" either (§2.3.3).
 - **The absence of a certification route.** No certification-requirements standard exists in the 3850x family before or after (§8.1).
 - **The scope of application.** Both editions apply to "all organizations … and all sizes, from the smallest to the largest" ✅.
 - **The absence of numbers.** Neither abstract mentions a metric, a threshold, a maturity level or an assessment. The family added assessment *in other documents* (§9.3), not in 38500.
@@ -330,31 +419,32 @@ The revision changed **the source of the principles, their number, the model's e
 
 ### 6.1 What Is Verified, and Where
 
-This is the section every reader wants and the one where this guide could get closest to the source. Three facts are verified at a primary source:
+Four facts are verified at a primary source:
 
-1. **38500:2024 has eleven principles and lists them.** Verified at iso.org/standard/92238: ISO/IEC TS 38501-2:2026 provides "sample governance of IT characteristics **for each of the 11 principles listed in ISO/IEC 38500** (see Annex A)" ✅. This is the strongest statement ISO's own catalogue carries about the count.
-2. **They are ISO 37000's principles.** This is the white paper's claim ⚠ (cross-reference ledger, §5.2 claim 3). It is *not* this pass's verification.
-3. **ISO 37000:2021's eleven principles, by name, category, clause and statement, are public and were read this pass** ✅ — at **committee.iso.org** (ISO/TC 309's own file store, slide 4 and slide 10 of the TC 309 presentation of ISO 37000, February 2022) and in the standard's **Table 1** as reproduced in the content overview ✅.
+1. **38500:2024 lists eleven principles, and the names and order are the standard's own** ✅ — read on the contents page of the published preview (pp. iii–iv, §2.3): clause 5 runs **5.2 Purpose · 5.3 Value generation · 5.4 Strategy · 5.5 Oversight · 5.6 Accountability · 5.7 Stakeholder engagement · 5.8 Leadership · 5.9 Data and decisions · 5.10 Risk governance · 5.11 Social responsibility · 5.12 Viability and performance over time**. Each is a three-part unit — *x.1 Principle*, *x.2 Governance implications for use of IT*, *x.3 Outcomes* — and the contents shows them **flat**: eleven in a row, with no group heading between them.
+2. **The count is independently corroborated** by ISO/IEC TS 38501-2:2026's abstract: "sample governance of IT characteristics **for each of the 11 principles listed in ISO/IEC 38500** (see Annex A)" ✅ (iso.org/standard/92238).
+3. **The order is ISO 37000's.** The eleven names at 5.2–5.12 stand in the same sequence as ISO 37000's clauses 6.1–6.11 ✅ — compare the table below.
+4. **ISO 37000:2021's eleven principles, by name, category, clause and statement, were read this pass** ✅ — at **committee.iso.org** (ISO/TC 309's own file store, slide 4 and slide 10 of the TC 309 presentation, February 2022) and in the standard's **Table 1** as reproduced in the content overview ✅.
 
-**What is not verified.** I could not read 38500:2024's own clause text. Therefore: whether 38500:2024 **words the eleven exactly as 37000 words them**; whether it **orders** them identically; whether it **groups** them into primary/foundational/enabling; whether it **adds, drops or renames** any when transposing them to IT — none of that is verified. The list below is the ISO 37000 list, presented because the white paper says 38500 adopted it, and labelled as the source from which the adoption was made. **It is not a list extracted from 38500:2024**, and no reader should cite it as one.
+**What is still not verified, and why the Statement column is ISO 37000's.** The preview stops before clause 5, so the text of each 38500:2024 principle — its statement, its governance implications, its outcomes — was not read. Therefore: whether 38500:2024 **words the eleven exactly as 37000 words them**; whether it **groups** them (the 38500 contents shows no group headings, where ISO 37000's table has three categories); whether it **adds, drops or renames** anything in the statement. The statements below are **ISO 37000's wording**, quoted as the source document's. Cite the **names and order** as 38500:2024's ✅ and the **statements** as ISO 37000's.
 
 ### 6.2 The Eleven Names, at ISO's Own Committee Store
 
-Read at committee.iso.org (ISO/TC 309, *ISO 37000:2021 Governance of organizations — Guidance*, presentation v1 February 2022) ✅ and confirmed against Table 1 of the content overview ✅:
+Statement column read at committee.iso.org (ISO/TC 309, *ISO 37000:2021 Governance of organizations — Guidance*, presentation v1 February 2022) ✅ and confirmed against Table 1 of the content overview ✅; the 38500:2024 clause numbers are from the standard's own contents page ✅ (§2.3):
 
-| # | Principle | Clause in ISO 37000:2021 | Category | Statement (ISO 37000 wording) ✅ |
-| --- | --- | --- | --- | --- |
-| 1 | **Purpose** | 6.1 | Primary | "The governing body should ensure that the organization's reason for existence is clearly defined as an organizational purpose … The governing body should also ensure that an associated set of organizational values is clearly defined." |
-| 2 | **Value generation** | 6.2 | Foundational | "The governing body should define the organization's value generation objectives such that they fulfil the organizational purpose in accordance with the organizational values and the natural environment, social, and economic context within which it operates." |
-| 3 | **Strategy** | 6.3 | Foundational | "The governing body should direct and engage with the organizational strategy, in accordance with the value generation model, to fulfil the organizational purpose." |
-| 4 | **Oversight** | 6.4 | Foundational | "The governing body should oversee the organization's performance to ensure that it meets the governing body's intentions for, and expectations of, the organization, its ethical behaviour and its compliance obligations." |
-| 5 | **Accountability** | 6.5 | Foundational | "The governing body should demonstrate its accountability to the organization as a whole and hold to account those to whom it has delegated." |
-| 6 | **Stakeholder engagement** | 6.6 | Enabling | "The governing body should ensure that the organization's stakeholders are appropriately engaged and their expectations considered." |
-| 7 | **Leadership** | 6.7 | Enabling | "The governing body should lead the organization ethically and effectively and ensure such leadership throughout the organization." |
-| 8 | **Data and decisions** | 6.8 | Enabling | "The governing body should recognize data as a valuable resource for decision-making by the governing body, the organization and others." |
-| 9 | **Risk governance** | 6.9 | Enabling | "The governing body should ensure that it considers the effect of uncertainty on the organizational purpose and associated strategic outcomes." |
-| 10 | **Social responsibility** | 6.10 | Enabling | "The governing body should ensure that decisions are transparent and aligned with broader societal expectations." |
-| 11 | **Viability and performance over time** | 6.11 | Enabling | "The governing body should ensure that the organization remains viable, and performs over time, without compromising the ability of current and future generations to meet their needs." |
+| # | Principle | 38500:2024 § (preview contents) ✅ | ISO 37000 § | Category (ISO 37000) | Statement (ISO 37000 wording) ✅ |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Purpose** | **5.2** | 6.1 | Primary | "The governing body should ensure that the organization's reason for existence is clearly defined as an organizational purpose … The governing body should also ensure that an associated set of organizational values is clearly defined." |
+| 2 | **Value generation** | **5.3** | 6.2 | Foundational | "The governing body should define the organization's value generation objectives such that they fulfil the organizational purpose in accordance with the organizational values and the natural environment, social, and economic context within which it operates." |
+| 3 | **Strategy** | **5.4** | 6.3 | Foundational | "The governing body should direct and engage with the organizational strategy, in accordance with the value generation model, to fulfil the organizational purpose." |
+| 4 | **Oversight** | **5.5** | 6.4 | Foundational | "The governing body should oversee the organization's performance to ensure that it meets the governing body's intentions for, and expectations of, the organization, its ethical behaviour and its compliance obligations." |
+| 5 | **Accountability** | **5.6** | 6.5 | Foundational | "The governing body should demonstrate its accountability to the organization as a whole and hold to account those to whom it has delegated." |
+| 6 | **Stakeholder engagement** | **5.7** | 6.6 | Enabling | "The governing body should ensure that the organization's stakeholders are appropriately engaged and their expectations considered." |
+| 7 | **Leadership** | **5.8** | 6.7 | Enabling | "The governing body should lead the organization ethically and effectively and ensure such leadership throughout the organization." |
+| 8 | **Data and decisions** | **5.9** | 6.8 | Enabling | "The governing body should recognize data as a valuable resource for decision-making by the governing body, the organization and others." |
+| 9 | **Risk governance** | **5.10** | 6.9 | Enabling | "The governing body should ensure that it considers the effect of uncertainty on the organizational purpose and associated strategic outcomes." |
+| 10 | **Social responsibility** | **5.11** | 6.10 | Enabling | "The governing body should ensure that decisions are transparent and aligned with broader societal expectations." |
+| 11 | **Viability and performance over time** | **5.12** | 6.11 | Enabling | "The governing body should ensure that the organization remains viable, and performs over time, without compromising the ability of current and future generations to meet their needs." |
 
 Three observations on the list, all factual, none of them a mapping:
 
@@ -362,29 +452,49 @@ Three observations on the list, all factual, none of them a mapping:
 - **Three of the eleven are IT-shaped without being IT-specific**: *Data and decisions*, *Risk governance*, *Viability and performance over time*. A 2024 IT-governance standard built on this list can speak to data and to risk without adding a single clause of its own — which is exactly what the SC 40 documents 38505-1:2026 and 38507:2022 do from outside (§9).
 - **None of the eleven is called "acquisition", "conformance", "responsibility" or "human behaviour"** ✅ — the four 2015 names that do not reappear in the 37000 list. *Strategy* reappears by name; *performance* appears as half of *Viability and performance over time*. What happened to the other four in 38500:2024's transposition is **not verified** and is not inferred here (§6.4).
 
-### 6.3 Why the Names Were Hard to Get, in Plain Terms
+### 6.3 How the Names Were Finally Confirmed
 
-For the record of this pass, because the parent asked for it explicitly and the sibling recorded the same obstacle: the eleven names appear **in an image** on the white paper page (the sibling's finding this pass ✅ cross-reference ledger), and images are not text. They are not in any catalogue abstract read this pass ✅; not in the SC 40 committee page ✅; and not in 38500:2024's abstract ✅. The ISO Online Browsing Platform, which would show the clause text for free, returned **HTTP 403** ✅. The route that worked was **ISO 37000's own material on ISO's committee server** — a primary source for the source document, not for 38500.
+For most of this pass the eleven names could not be got from 38500:2024 at all: they appear **in an image** on the white paper page (the sibling's finding ✅ cross-reference ledger), and images are not text. They are not in any catalogue abstract ✅, not on the SC 40 committee page ✅, and not in 38500:2024's abstract ✅; the ISO Online Browsing Platform returned **HTTP 403** ✅. The route that worked first was **ISO 37000's own material on ISO's committee server** — a primary source for the source document, not for 38500.
+
+They were then confirmed **from the standard itself**: the contents page of the published preview (pp. iii–iv) lists all eleven at 5.2–5.12, in ISO 37000's order, with the three subclauses under each (§2.3) ✅. The names and the order are therefore now 38500:2024's own and no longer need to be carried from 37000. What is still carried is the **sentence** under each name (§6.1).
 
 ### 6.4 The Question of the Missing Four
 
-A reader can see the problem without the paywall: four principles the 2015 edition named do not appear among the eleven ✅, and the 2024 edition's abstract does not say what became of them. Three possibilities, all consistent with the evidence, none verified: they were folded into the guidance under other principles (e.g. a conformance requirement inside *Oversight*, an acquisition test inside *Value generation*); they were dropped as IT-specific advice that a generic governance standard should not carry; or they were retained in an annex. **This guide asserts none of the three.** What can be said without the text is that the question *"is this acquisition the right choice, at a defensible price, compared against alternatives?"* — the 2015 principle's question, and the only one of the six with a price in it — is not the name of any principle in the 2024 source list ✅, and that a board which relied on a 2015-shaped policy for its procurement gate is relying on a principle the new edition does not name.
+A reader can see the problem without the paywall: four principles the 2015 edition named do not appear among the eleven ✅ — *acquisition*, *conformance*, *responsibility*, *human behaviour* — and neither the 2024 edition's abstract nor its Foreword says what became of them. Three possibilities, all consistent with the evidence, one now eliminated:
+
+- **Possibility one — folded into the guidance under other principles** (a conformance requirement inside *Oversight*, an acquisition test inside *Value generation*). Not verified; the clause text is behind the paywall.
+- **Possibility two — dropped as IT-specific advice a generic governance standard should not carry.** Not verified as a decision, though the absence of the names from the contents is a fact ✅.
+- **Possibility three — retained in an annex.** **Eliminated** ✅: the contents runs from 7.2.7 straight to the Bibliography on p. 21; there is no annex (§2.3).
+
+And one of the four has been **traced to a sentence**: **"human behaviour" appears verbatim in §4.1.4** — "expectations are clearly stated to ensure that use remains within these parameters (including human behaviour)" ✅ (§2.3.3). It is no longer a principle; it is a parenthesis inside *Ethical behaviour*. That is the only one of the four this pass could find, and it is a phrase, not a clause.
+
+What can be said without the remaining text: the question *"is this acquisition the right choice, at a defensible price, compared against alternatives?"* — the 2015 principle's question, and the only one of the six with a price in it — is not the name of any principle in the 2024 list ✅, so a board that relied on a 2015-shaped policy for its procurement gate is relying on a principle the new edition does not name.
 
 ---
 
-## 7. The Model: Evaluate, Direct and Monitor and the Element Added
+## 7. The Model: Engage Stakeholders, Evaluate, Direct, Monitor
 
-### 7.1 The Triad and Its Provenance
+### 7.1 The Four Elements, and Their Order, From the Contents
 
-**Evaluate — Direct — Monitor** is the model the 2015 edition carried and the 2024 edition keeps. Verified for 2024 at one remove and labelled: ISO/IEC TS 38508:2024 (published 2024-02-23 ✅, the same day as 38500:2024) describes itself as guiding governing bodies "to **evaluate, direct and monitor** the introduction and use of a digital service platform, applying **the governance principles of ISO/IEC 38500**" ✅ (iso.org/standard/82288). No read of 38500:2024's own model clause was possible this pass (§2.3).
+The model is now read at the source. The contents (p. iii) puts clause 6, *Model for the governance of IT*, as: 6.1 Introduction · **6.2 Governance of IT practice**, with four subclauses in this order — **6.2.1 Engage stakeholders · 6.2.2 Evaluate · 6.2.3 Direct · 6.2.4 Monitor** · **6.3 Management of IT practice** · 6.4 Framework for the governance of IT ✅ (§2.3).
+
+Three readings of that ordering, and none of them needs the clause text:
+
+1. **Engagement comes first.** The 2024 addition is not an appendix at the end of the cycle: it is 6.2.1, before *evaluate*. A board that engages after it has evaluated is consulting on a decision it has already formed; one that engages before is evaluating with the stakeholders' expectations as an input.
+2. **The triad survives intact beneath it** — evaluate, direct, monitor at 6.2.2–6.2.4 — and they are *subclauses of a practice*, not the model's name: the clause is called "Governance of IT practice", and the four verbs are what the practice consists of.
+3. **Management gets its own practice clause** (6.3, "Management of IT practice") beside governance's (6.2) — the governance/management split of §2.3.1 term 3.7, carried into the model clause rather than argued in an annex.
+
+There is a fourth fact, in clause 3: **the standard defines its own model verbs as terms** — *direct* is 3.1, *evaluate* is 3.2, *monitor* is 3.8 — each with a Note on what it means "within the context of the governance of IT" (§2.3.1) ✅. The model is a glossary before it is a diagram.
+
+Corroborated at one remove, as before: ISO/IEC TS 38508:2024 (published 2024-02-23 ✅, the same day as 38500:2024) describes itself as guiding governing bodies "to **evaluate, direct and monitor** the introduction and use of a digital service platform, applying **the governance principles of ISO/IEC 38500**" ✅ (iso.org/standard/82288) — which is what that standard does with the triad; it does not contradict the four-element model.
 
 Note what TS 38508 shows about how the model is used: **it is used for a single decision** — "the introduction and use of a digital service platform" — which is the use this guide puts it to in §11 and §15. The model is a cycle for one decision, not a calendar.
 
 ### 7.2 The 2024 Addition: "Engage Stakeholders"
 
-Per the white paper ⚠ (cross-reference ledger, §5.2 claim 4), the "more noticeable change" to the model was the **addition of "engage stakeholders"** as an element. If that is right, the model is no longer a triad but a set of at least four elements, and the order in which a board engages stakeholders relative to evaluating matters: engagement *before* evaluating is a different governance practice from engagement *after* directing.
+Now verified at the source rather than carried: the Foreword says "the model has been updated to include 'engage stakeholders'" ✅, and the contents names 6.2.1 *Engage stakeholders* ✅ — the phrase is the standard's own, and it sits first (§7.1). What remains unverified is the **content** of the subclause (the text of 6.2.1 is not in the preview), the diagram the standard carries, and whether the elements are joined in a loop — the node names are readable, the arrows are not ⚠.
 
-This pass could not verify (a) the element's exact name as 38500 words it, (b) its position in the cycle, or (c) whether further elements were added ⚠ (§17). What can be said is that the addressee change (§5.2 claim 5) and the model change are the same change: if governance is "exercised throughout the organization", then the parties whose expectations the governing body must consider include the people doing the governing. A model with three verbs for the board and no verb for the organisation is a model whose addressee is only the board.
+What can be said on the names alone is that the addressee change (§5.2 claim 5, §2.3.2) and the model change are the same change: if the standard "recognizes that governance occurs throughout the organization", then the parties whose expectations the governing body must consider include the people doing the governing. A model with three verbs for the board and no verb for the organisation is a model whose addressee is only the board — and 2024 supplied exactly that missing verb, first in the list.
 
 ### 7.3 The COBIT Question: EDM Is the Same Three Words
 
@@ -392,8 +502,8 @@ COBIT's governance domain is called **EDM — Evaluate, Direct, Monitor**; the s
 
 | | **ISO/IEC 38500's model** | **COBIT's EDM domain** |
 | --- | --- | --- |
-| What it is | A model of what a **governing body does** with respect to IT: evaluate, direct, monitor | A **domain of an objectives framework** — one of five, containing governance objectives (the sibling records 5 EDM objectives within 40) |
-| Granularity | Three elements (plus "engage stakeholders" from 2024 ⚠) | Named objectives, each with purpose, guidance and evidence expectations |
+| What it is | A model of what a **governing body does** with respect to IT: engage stakeholders, evaluate, direct, monitor | A **domain of an objectives framework** — one of five, containing governance objectives (the sibling records 5 EDM objectives within 40) |
+| Granularity | Four elements, 6.2.1–6.2.4 ✅ | Named objectives, each with purpose, guidance and evidence expectations |
 | What it produces | A description of the body's practice | An assessable governance system with capability levels |
 | Can it be audited? | Not as a statement; only its artefacts can be examined | Yes — against the objectives and the assessment programme |
 | Who wrote it | ISO/IEC JTC 1/SC 40, with **ISACA as a category-A liaison** ✅ | ISACA, the same organisation |
@@ -438,7 +548,7 @@ Note the phrase **"rating scale appropriate for principles-based governance of I
 
 ### 8.3 No Controls, No Metrics, No Thresholds
 
-The catalogue abstracts of 38500:2015 and 38500:2024 ✅ contain no control objectives, no metric, no threshold, no maturity level and no audit procedure. The family's abstract for 38503 is where "criteria" and "maturity" first appear ✅. So: **38500 names none of the three things a board paper needs to be decided** — no number, no limit, no test. A bank that wants a number buys 38503 or builds one; a bank that wants a limit takes it from its risk appetite framework; a bank that wants a test takes it from internal audit or COBIT.
+The catalogue abstracts of 38500:2015 and 38500:2024 ✅ contain no control objectives, no metric, no threshold, no maturity level and no audit procedure. The family's abstract for 38503 is where "criteria" and "maturity" first appear ✅. And the readable pages of the 2024 text — contents, Foreword, Introduction, Scope, Terms and clause 4 down to §4.2 ✅ — confirm it: no metric, no threshold, no maturity level, no assessment, no control objective; the word "shall" appears only in the Foreword's boilerplate about patents (§2.3.3). So: **38500 names none of the three things a board paper needs to be decided** — no number, no limit, no test. A bank that wants a number buys 38503 or builds one; a bank that wants a limit takes it from its risk appetite framework; a bank that wants a test takes it from internal audit or COBIT.
 
 ### 8.4 "Principles Cannot Be Failed" — the Argument, Concretely
 
@@ -528,7 +638,7 @@ The most common error in a bank's technology-governance pack is treating these t
 | --- | --- | --- | --- |
 | The question it answers | "Is this governing body attending to the right things in the use of IT?" | "Is the governance *system* designed and operating, objective by objective?" | "Did the management body do these nine things, and can you show when?" |
 | Addressee | "Members of governing bodies … and those that support them" ✅ | Governance practitioners, assessors, assurance functions | "The management body of the financial entity" ✅ (sibling §6.1) |
-| Form | Guidance; principles; six framework elements ⚠ | Framework: five domains, forty objectives, five sections, three assessment tiers ✅ (cross-reference ledger) | Regulation: binding duties on named office-holders ✅ |
+| Form | Guidance; principles; six framework elements ✅ (7.2.2–7.2.7) | Framework: five domains, forty objectives, five sections, three assessment tiers ✅ (cross-reference ledger) | Regulation: binding duties on named office-holders ✅ |
 | Output | A practice and a vocabulary | An assessed governance system with capability levels | An enforceable duty, with supervisory consequences |
 | Can it be failed? | No (§8.4) | Against its objectives, yes | Yes — and it is a statutory obligation |
 
@@ -551,11 +661,11 @@ DORA Article 5, per the sibling's ledger, requires the management body to "defin
 
 ### 11.1 The Method, and the Label
 
-The mapping below is **this guide's construction**, and it is labelled so that no reader mistakes it for the standard's own text. What is from the source: the eleven principle **names** (ISO 37000:2021, read at committee.iso.org ✅); the six framework elements ⚠; the model's verbs ✅. What is the guide's: the question column, the evidence column and the minute column. The standard supplies none of the three — 38500:2024's abstract states guidance, not questions, and the text is paywalled ✅.
+The mapping below is **this guide's construction**, and it is labelled so that no reader mistakes it for the standard's own text. What is from the source: the eleven principle **names** and their order (38500:2024's own contents, 5.2–5.12 ✅); the six framework elements ✅ (7.2.2–7.2.7); the model's four elements ✅ (6.2.1–6.2.4). What is the guide's: the question column, the evidence column and the minute column. The standard supplies none of the three — 38500:2024's abstract states guidance, not questions, and the text is paywalled ✅.
 
 ### 11.2 The Question Book, One Line per Principle
 
-| Principle (ISO 37000 list ✅; 38500:2024's adoption ⚠) | The question a technology committee can ask | The artefact that answers it | The minute line it produces |
+| Principle (names as 38500:2024 lists them, 5.2–5.12 ✅; statements from ISO 37000) | The question a technology committee can ask | The artefact that answers it | The minute line it produces |
 | --- | --- | --- | --- |
 | **Purpose** | What in this decision serves the bank's purpose, and what would we tell depositors? | The business case's "why this, why now" section, one page | "The Committee considered the purpose served by the investment as set out in §1 of the paper" |
 | **Value generation** | What value, measured how, over what period, against which alternative? | A quantified case with a comparator and the assumptions | "The Committee noted the expected value of CHF … over … years against a do-nothing comparator" |
@@ -573,7 +683,7 @@ Read the last column. That is all a board minute can hold. Every row is a senten
 
 ### 11.3 The Six Elements as a Committee Calendar
 
-The white paper's six elements ⚠ bear on frequency, which a question book does not. This is the guide's construction:
+The six elements of clause 7.2 ✅ bear on frequency, which a question book does not. This is the guide's construction:
 
 | Element | When it appears in a committee's year | Artefact the committee holds |
 | --- | --- | --- |
@@ -596,12 +706,12 @@ It cannot supply the answer, the measure or the trade-off. It cannot convert a c
 
 ### 12.1 Does 38500:2024 Address Governing-Body Competence?
 
-**Unverified, and the honest answer is that this pass could not find out.** What was checked:
+**Still unverified, and the honest answer is that this pass could not find out.** What was checked:
 
 - 38500:2024's catalogue abstract ✅ — no mention of competence, skills, training or qualification.
 - 38500:2015's abstract ✅ — none either.
 - SC 40's committee page ✅ and catalogue listing ✅ — no SC 40 document with competence, training or qualification in its title.
-- The 2024 text itself — paywalled, OBP blocked ✅ (§2.3).
+- **The pages of 38500:2024 that are readable** — contents, Foreword, Introduction, Scope, Terms and clause 4 ✅ (§2.3): the words "competence", "competent", "skill", "training" and "qualification" do not appear. Clauses 5–7 remain behind the paywall ⚠.
 
 What the **source** document says: ISO 37000:2021 has a clause explicitly headed **"4.3.2 Competence"** under "4.3 The governing body" ✅ (content overview table of contents), and one of its three governance outcomes, *Ethical behaviour*, includes **"competence and probity in the manner in which it makes decisions"** ✅. So the general governance standard from which 38500:2024 adopted its principles **does** address competence. Whether the IT standard carried the clause across, abbreviated it, or left it out is exactly the kind of transposition this pass could not read. Recorded in §17; not inferred.
 
@@ -704,7 +814,7 @@ SC 40 published 38503 in 2022, 38501-1 and TS 38501-2 in 2026, opened AWI 38502 
 
 Four things the evidence settles:
 
-- 38500:2024 is guidance with eleven principles adopted from ISO 37000 ✅/⚠, a model whose verbs are evaluate, direct, monitor ✅ plus an element the white paper says was added ⚠, and six framework elements ⚠.
+- 38500:2024 is guidance with eleven principles named and ordered as ISO 37000's, a model of four elements (engage stakeholders, evaluate, direct, monitor) and a framework of six elements (direction, capability, policy, delegation, performance, accountability) — all four read on the standard's own contents ✅.
 - There is no certification scheme for it in the ISO catalogue ✅, and an explicit certification disclaimer in one family member ✅.
 - The family now contains assessment instruments with a rating scale ✅ and a maturity method ✅.
 - The statutory duty that a supervisor enforces is DORA Article 5's, and it is more concrete than anything in the standard ✅ (sibling).
@@ -767,7 +877,7 @@ Then, at the next meeting, the schedule was amended (threshold: total contract v
 
 ## 16. The Claims Audit
 
-Verified means read at the issuing body's own page or in a statutory text this pass (27 December 2026). Every row carries its source.
+Verified means read at the issuing body's own page, in a statutory text, or in the published document preview of the standard (iteh.ai sample 81684) this pass (27 December 2026). Every row carries its source.
 
 | # | Claim | Section | Mark | Source read this pass |
 | --- | --- | --- | --- | --- |
@@ -784,10 +894,10 @@ Verified means read at the issuing body's own page or in a statutory text this p
 | 11 | The eleven names, categories, clauses and statements of **ISO 37000:2021** are as tabulated | §6.2 | ✅ | committee.iso.org (TC 309 slides, Feb 2022); ISO 37000:2021 Table 1 in the content overview |
 | 12 | ISO 37000:2021 is 36 pages, CHF 196, TC 309, confirmed 90.93 on 2026-08-04 | §5.1 | ✅ | iso.org/standard/65036 |
 | 13 | ISO 37000 states its three governance outcomes as quoted | §5.3 | ✅ | content overview (© ISO 2021) — secondary host |
-| 14 | 38500:2024 adopted ISO 37000's principles; six → eleven; "engage stakeholders" added; governance "exercised throughout the organization" | §5.2, §7.2 | ⚠ | cross-reference ledger, [it_governance_guide.md](it_governance_guide.md) §5.3 — white paper not re-read |
-| 15 | The six framework elements are direction, capability, policy, delegation, performance, accountability | §5.4 | ⚠ | cross-reference ledger, sibling §5.4 |
+| 14 | 38500:2024 adopted ISO 37000's principles; "engage stakeholders" added to the model; governance "occurs throughout the organization" | §5.1, §5.2, §7.2 | ✅ (Foreword; Introduction; contents) — ⚠ only for the "six" the 2015 edition had | preview pp. iii–iv, v, vi (iteh.ai sample 81684) |
+| 15 | The six framework elements are direction (7.2.2), capability (7.2.3), policy (7.2.4), delegation (7.2.5), performance (7.2.6), accountability (7.2.7); the framework was "updated from ISO/IEC TR 38502" | §5.4 | ✅ | preview p. iv (contents) and p. v (Foreword) |
 | 16 | The 2015 six principles are responsibility, strategy, acquisition, performance, conformance, human behaviour | §4.2 | ⚠ | cross-reference ledger, sibling §5.2 |
-| 17 | 38500's model verbs are evaluate, direct, monitor, and 38508:2024 uses that triad as 38500's model | §7.1 | ✅ | iso.org/standard/82288 |
+| 17 | 38500's model has the verbs evaluate, direct, monitor — at 6.2.2, 6.2.3, 6.2.4 — and 38508:2024 uses that triad as 38500's model | §7.1 | ✅ | preview p. iii (contents); iso.org/standard/82288 |
 | 18 | The 38501 series: TS 38501:2015 withdrawn 2026-10-27; 38501-1:2026 published 2026-10-07 (13 pp, CHF 100); TS 38501-2:2026 published 2026-08-25 (15 pp, CHF 100) | §9.1 | ✅ | iso.org/standard/45263 · 92237 · 92238 |
 | 19 | TR 38502:2017 is 11 pages, Ed. 2, catalogue stage 90.92, own page 90.93 confirmed 2023-08-25; AWI 38502 opened 20.00 on 2026-11-06 | §9.1, §9.2(b) | ✅ | iso.org/standard/74358 · 94963 · SC 40 catalogue |
 | 20 | 38503:2022 provides approaches, criteria, evidence guidance and "a method for determining the maturity" of governance of IT | §8.2 | ✅ | iso.org/standard/75547 |
@@ -802,7 +912,16 @@ Verified means read at the issuing body's own page or in a statutory text this p
 | 29 | The 21-page 2024 edition is 9 pages / 75% longer than the 12-page 2015 edition; CHF 155 over 21 pages is CHF 7.38 a page | §2.1 | ✅ | arithmetic on the verified figures |
 | 30 | The repository holds 729 markdown files, of which 2 mention "38500" (it_governance_guide.md ×36, data_governance_guide.md ×1) | §1.1 | ✅ | repository measurement this pass |
 | 31 | data_governance_guide.md cites 38505-1:**2017** (withdrawn) and prints a title that is not the catalogue title | §9.4 | ❌ | iso.org/standard/56639 · 87195 · data_governance_guide.md |
-| 32 | The white paper's own wording, and the eleven names **as 38500:2024 words them** | §5.1, §6.1 | ⚠ | not read this pass — recorded in §17 |
+| 32 | The SC 40 white paper's own wording (the differences paper) | §5.1, §5.2 | ⚠ | still not read this pass — carried on the sibling's ledger |
+| 33 | The Foreword's three main changes are as quoted, and the edition "cancels and replaces" the 2015 edition | §5.1 | ✅ | preview p. v |
+| 34 | Clause 2's sole normative reference is ISO 37000 | §2.3 | ✅ | preview p. 1 |
+| 35 | Clause 3 defines ten terms (3.1–3.10) as quoted, incl. governance = "human-based system comprising directing, overseeing and accountability" and management = "within the authority and accountability established by governance" | §2.3.1 | ✅ | preview pp. 1–2 |
+| 36 | Clause 4 states the three outcomes; §4.1.1 says the practice "can occur throughout the organization" while the governing body "retains ultimate accountability"; §4.1.4 contains "(including human behaviour)"; §4.1.3 cites ISO/IEC 38507 | §2.3.3 | ✅ | preview pp. 3–4 |
+| 37 | The eleven principle names and order (5.2–5.12) and the three-part subclause structure (Principle · Governance implications for use of IT · Outcomes) | §2.3, §6.1 | ✅ | preview pp. iii–iv (contents) |
+| 38 | The model is four elements: 6.2.1 Engage stakeholders, 6.2.2 Evaluate, 6.2.3 Direct, 6.2.4 Monitor; 6.3 Management of IT practice is a separate clause | §7.1 | ✅ | preview p. iii (contents) |
+| 39 | There are no annexes; the contents runs from 7.2.7 to the Bibliography on p. 21 | §2.3, §6.4 | ✅ | preview pp. iii–iv |
+| 40 | The catalogue abstract is clause 1 (Scope) verbatim | §2.2 | ✅ | preview p. 1 vs iso.org/standard/81684 |
+| 41 | The Introduction says the document "is addressed primarily to the governing body but recognizes that governance occurs throughout the organization" and provides "principle-based guidelines … does not include specific implementation detail" | §2.3.2 | ✅ | preview p. vi |
 
 ---
 
@@ -810,24 +929,24 @@ Verified means read at the issuing body's own page or in a statutory text this p
 
 ### 17.1 What Could Not Be Verified
 
-Honest ledger, most material first. Each of these is a gap this pass chose to state rather than fill.
+Honest ledger, most material first. **Rewritten 27 December 2026 after the published preview of the standard was read (§2.3).** Items the preview closed are kept in place and marked **closed**, with the item's new status, so that a reader of an earlier draft can see what changed and what it changed to.
 
 | # | Item | What was tried | Status |
 | --- | --- | --- | --- |
-| 1 | **The eleven principle names as 38500:2024 itself words them** (wording, order, grouping, annex position) | 38500:2024's page ✅; OBP → HTTP 403 ✅; sibling's ledger; ISO 37000 material at committee.iso.org ✅ (used, labelled) | ⚠ — names carried from ISO 37000; not a reading of 38500 |
-| 2 | **38500:2024's clause structure, terms and definitions, and any normative references** | catalogue page shows none; OBP blocked | ⚠ — blocked by paywall |
-| 3 | **Whether 38500:2024 contains a "shall"** (i.e. the absence of requirements in the clause text, as distinct from the abstract's "guiding principles") | abstract ✅ | ⚠ — inferred from document type |
-| 4 | **Whether 38500:2024 retains "human behaviour", "acquisition", "conformance" or "responsibility"** under some other name | 37000 list contains none of the four names ✅ | ⚠ — recorded as an open question (§6.4) |
-| 5 | **Whether 38500:2024 addresses governing-body competence** | abstracts of both editions ✅; SC 40 catalogue ✅; ISO 37000 has clause 4.3.2 ✅ | ⚠ — not reported either way (§12.1) |
-| 6 | **The SC 40 white paper's exact wording and page** | not linked from the committee page ✅; file-store paths 400/404; three web queries empty | ⚠ — carried on the sibling's ledger only |
-| 7 | **The position of "engage stakeholders" in the 2024 model, and whether further elements were added** | white paper unreachable | ⚠ |
+| 1 | **The wording of the eleven principle statements, and of the *Governance implications for use of IT* and *Outcomes* subclauses under each** | preview pp. i–4 (clause 5 is not included); OBP → HTTP 403 | ⚠ — the **names and order are now read** (§2.3, §6.1); the sentence under each name is not |
+| 2 | **38500:2024's clause structure, terms and definitions, and its normative reference** | catalogue page showed none; **preview pp. i–2** | **closed** ✅ — clause map (§2.3), ten terms (§2.3.1), ISO 37000 the sole normative reference |
+| 3 | **Whether 38500:2024 contains a "shall"** | **preview pp. 1–4** | **partly closed** ✅ — no "shall" in clauses 1–4 (the only occurrence on those pages is the Foreword's patent boilerplate); clauses 5–7 unread ⚠ |
+| 4 | **Whether 38500:2024 retains "human behaviour", "acquisition", "conformance" or "responsibility"** | **preview §4.1.4 and the contents** | **partly closed** ✅ — "human behaviour" appears verbatim in §4.1.4 as a parenthesis inside *Ethical behaviour* (§6.4); the other three are not in the readable pages; **no annex exists** to retain them in |
+| 5 | **Whether 38500:2024 addresses governing-body competence** | abstracts of both editions ✅; SC 40 catalogue ✅; **preview pp. i–4 — no mention of competence, skill, training or qualification**; ISO 37000 has clause 4.3.2 ✅ | ⚠ — not reported either way (§12.1); clauses 5–7 unread |
+| 6 | **The SC 40 white paper's exact wording and page** | not linked from the committee page ✅; file-store paths 400/404; three web queries empty | ⚠ — **no longer load-bearing**: the Foreword and Introduction give the same changes in the standard's own words (§5.1, §2.3.2) |
+| 7 | **The position of "engage stakeholders" in the 2024 model, and whether further elements were added** | white paper unreachable; **preview contents p. iii** | **closed** for the position ✅ — 6.2.1, first of four (§7.1); the content of that subclause is still unread ⚠ |
 | 8 | **AS 8015-2005's drafting committee** (widely reported as IT-030) | Standards Australia store page names no committee | ⚠ |
 | 9 | **The 2015 edition's price** | withdrawn; page shows none | ⚠ — irrelevant to a purchase but relevant to comparisons |
 | 10 | **ISO/IEC TR 38505-2:2018's abstract** | page failed to load twice (HTTP error) | ⚠ — title/stage taken from the SC 40 catalogue ✅ |
-| 11 | **Whether any national body republishes the 2024 text or a preview** | Australia: adoptions of 2008 and 2015 found ✅; no 2024 adoption found; Bing queries for 2024 previews returned nothing | ⚠ — see §17.1.1 |
+| 11 | **Whether any national body republishes the 2024 text or a preview** | Australia: adoptions of 2008 and 2015 found ✅; no 2024 adoption found. **A commercial document preview (a standards reseller's sample PDF) does exist and was read ✅** | ⚠ for national bodies; ✅ that a third-party preview exists (§2.3) |
 | 12 | **Any official 38500↔COBIT crosswalk** | SC 40 catalogue ✅ — none exists | ✅ as a negative finding, but it means any crosswalk in use is a third party's |
 
-**17.1.1 On the national-body question.** The parent asked whether any national body or standards body republishes the 2024 text or a preview. What this pass found: **Standards Australia's storefront carries the 2005, 2010 and 2016 Australian adoptions, all marked Superseded** ✅, and **no Australian adoption of the 2024 edition appeared** in the two product pages read ✅. No preview of the 2024 text was found at any national body; ISO's own preview route (OBP) returned 403 ✅. So: no national-body preview was verified this pass, and no claim is made that none exists.
+**17.1.1 On the national-body question.** The parent asked whether any national body or standards body republishes the 2024 text or a preview. What this pass found: **Standards Australia's storefront carries the 2005, 2010 and 2016 Australian adoptions, all marked Superseded** ✅, and **no Australian adoption of the 2024 edition appeared** in the two product pages read ✅. No preview of the 2024 text was found at any national body; ISO's own preview route (OBP) returned 403 ✅. **A preview does exist commercially**: the sample PDF distributed by the reseller iTeh (`standards.iteh.ai`, sample 81684) carries the front matter and pages 1–4 and was read on 27 December 2026 (§2.3). It is a reseller's sample, not an ISO or national-body publication, and this guide treats it as the document's own text — the pages carry the ISO/IEC copyright line and the edition's page numbering. Its coverage stops at §4.2, so no claim is made about pages it does not include.
 
 ### 17.2 Glossary
 
@@ -840,10 +959,10 @@ Honest ledger, most material first. Each of these is a gap this pass chose to st
 | **Certification scheme** | A scheme by which a body certifies conformity to a requirements standard; none exists for the 3850x family in ISO's catalogue ✅ |
 | **Assessment scheme** | An instrument for rating an organisation against principles without certifying it — TS 38501-2:2026 ✅ |
 | **Rating scale** | The scored vocabulary an assessment scheme needs when there is no pass mark — TS 38501-2:2026's own phrase ✅ |
-| **EDM (38500's model)** | **Evaluate, Direct, Monitor** — the triad of the standard's model ✅, with "engage stakeholders" added in 2024 ⚠ |
+| **EDM (38500's model)** | **Evaluate, Direct, Monitor** — the triad of the standard's model (6.2.2–6.2.4) ✅, with **engage stakeholders** added in 2024 as 6.2.1, first ✅ |
 | **EDM (COBIT's domain)** | One of COBIT's five domains, of the same name; an objectives domain, not a model (§7.3) ✅ (cross-reference ledger) |
-| **Framework element** | One of the six the white paper enumerates: direction, capability, policy, delegation, performance, accountability ⚠ |
-| **Addressee** | The party a standard is written for; 38500:2024's is "members of governing bodies … and those that support them" ✅, and the white paper says governance is "exercised throughout the organization" ⚠ |
+| **Framework element** | One of the six in clause 7.2: direction, capability, policy, delegation, performance, accountability ✅ (names and order; the subclause text is paywalled) |
+| **Addressee** | The party a standard is written for; 38500:2024's is "members of governing bodies … and those that support them" ✅, and the Introduction adds that the document "is addressed primarily to the governing body but recognizes that governance occurs throughout the organization" ✅ |
 | **Governance of IT** | In the standard's words, a "domain of governance of organizations" ✅ — not a synonym for IT management |
 | **Delegation schedule** | The written allocation of authority with limits; the one framework element that cannot be answered without an artefact (§5.4); owned in depth by [it_governance_guide.md](it_governance_guide.md) §8 |
 | **Question book** | This guide's construction: the eleven principles turned into questions with required artefacts (§11) — not the standard's text |
@@ -869,6 +988,8 @@ Honest ledger, most material first. Each of these is a gap this pass chose to st
 The document is 21 pages, CHF 155, published 23 February 2024, and it tells a governing body what to ask about IT, not what to decide about it. It cannot be failed: no certification scheme, no requirements, an explicit disclaimer in one sibling, and a Technical Report whose entire subject is how to write a document of its kind. In 2024 it changed its source of principles — ISO 37000's eleven — its model — adding "engage stakeholders" — and, most importantly, its addressee: from the governing body to governance "exercised throughout the organization". The advice did not change, because there was no new advice to give.
 
 **The consequence is stated once more in the plainest words available: a standard addressed to everyone is a standard nobody can be held to.** Its value is exactly the quality of the questions it puts at the top — and those questions, asked in a committee room about one contract, found that a five-year CHF 42 million commitment sat inside a CHF 10 million annual authority and that nobody by name had accepted the risk. Its liability is that a board can cite eleven principles, record eleven minutes, and decide nothing at all. Being rated against it is not the same as being governed by it. Both facts are true, and this guide does not choose between them.
+
+**What the preview changed is the evidence, not the argument.** Read on 27 December 2026 (§2.3), it supplied the clause map, the ten defined terms, the three outcomes, the eleven names in their order, the four verbs of the model (engage stakeholders first) and the six framework elements — and it confirmed that the one word the 2015 edition leaned on, "human behaviour", survives only as a parenthesis inside *Ethical behaviour*. What it did not change: the sentences under the eleven names are still ISO 37000's, the decision is still the board's, and the standard still names no number.
 
 The discipline is elsewhere: the decisions, the committee architecture, the delegation and the refusal. This is the standard read closely, and it is a question book. Nothing else.
 
