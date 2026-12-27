@@ -908,7 +908,7 @@ None of the five survives contact with the two situations in §13 without being 
 
 ### The estate, as proposed
 
-Cymbal Bank, Singapore-incorporated, has an estate that looks like most banks of its size: a legacy IBM MQ backbone (6 queue managers) carrying payments and core-banking traffic; two Kafka clusters, one in each of two data centres; and 240 microservices of which **60 produce events** (18 core services, 120 edge services — the other 102 both consume and produce nothing event-shaped). A platform team proposes putting EventMesh at the edge so that no application holds a broker client or a broker credential, and so that the two Kafka clusters plus the MQ estate present one API.
+Cymbal Bank, Singapore-incorporated, has an estate that looks like most banks of its size: a legacy IBM MQ backbone (6 queue managers) carrying payments and core-banking traffic; two Kafka clusters, one in each of two data centres; and 240 microservices of which **138 produce events** (18 core services, 120 edge services — 18 + 120 = 138; the other 102 neither consume nor produce an event). A platform team proposes putting EventMesh at the edge so that no application holds a broker client or a broker credential, and so that the two Kafka clusters plus the MQ estate present one API.
 
 ### The size of the event fabric, derived
 
