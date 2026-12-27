@@ -96,7 +96,7 @@ Three things are worth saying about that table before the details.
 ### 2.3 The artefacts a bank actually produces
 
 For a single quarterly COREP/FINREP submission, the evidence pack a mature institution can assemble consists of: the submission instance and its acknowledgement; the validation report showing which rules ran and which were overridden with reasons; the reconciliation pack for each hop with control totals and break ageing; the adjustment log with reason codes and approvers; the lineage extract for the data points in scope, at attribute level; the variance commentary against the prior period with an explanation of movement types; the sign-off sheet with named preparer, reviewer and accountable executive; and the archive snapshot containing the rules and DPM version in force for that reference date. The [Financial Risk & Compliance Systems Guide](financial_risk_compliance_systems_guide.md) §9.4 describes the platform that holds this; §12 of this guide describes the parts.
----
+
 
 ## 3. Three Definitions of the Same Word
 
@@ -223,7 +223,7 @@ A **break** is a difference that reconciliation has not yet explained. Three dis
 Three tiers of consequence, in ascending order. In an **internal audit** of the reporting process, an unreconciled break is a finding against the control's design or its operation — the distinction matters, because a control that was designed to catch errors and caught one is working, while a control that never produced a break at all is often not running. In the **external audit of the financial statements**, an unresolved break becomes a matter of evidence for the affected accounts and can force a post-close adjustment or a disclosure. In the **supervisory relationship**, it becomes a data-quality incident with a remediation date: the ECB's own register of data quality issues and limitations requires an assessment of severity, root cause analysis, "a quantitative impact analysis of material/severe data errors on the risk and business areas affected", remediation deadlines and "a date for effective remediation (including appropriate evidence)" (ECB Guide, May 2024, §3.5(3)).
 
 The report always lands in the same place: the break with the least explanation. Not the largest break — the least explained one. That is why §7 (adjustments) and §5 are the same subject viewed from two ends.
----
+
 
 ## 6. The Close Calendar
 
@@ -364,7 +364,6 @@ The four ways it goes wrong, in descending frequency:
 4. **The waiver.** A prudential waiver changes the solo scope; the reporting calendar and the template population may not have been updated to match.
 
 Each of the four has the same remedy at the chain level: the scope is **data**, not judgement. The consolidation entity list for each return and reference date must be a versioned artefact, produced by the same governance as the returns themselves, with the accounting scope, the prudential scope and the entity list for each return reconciled against each other and the differences documented — the same discipline that §5 applies to numbers, applied to entities.
----
 
 ## 9. The Calculation Layer
 
@@ -505,7 +504,7 @@ One case could be verified at source during this pass, and it is directly about 
 Read that case against §2's twelve links. A misclassification of corporate exposures sustained for 15 consecutive quarters is not a calculation error; it is a failure of links 4 through 9 sustained across fifteen closes, with the reconciliation and validation layers failing to produce a difference that anyone escalated. Twenty-one quarters for the CVA exclusion is the same failure in a second, separately-owned chain. **The supervisory observation is not "the rule was applied incorrectly" — it is "the chain did not notice".**
 
 Nothing else of this kind could be verified in this pass: no Federal Reserve or OCC enforcement action specifically for regulatory-reporting control failure, and no MAS action, was located at a primary source during the verification window. That is recorded as a gap, not as evidence of absence (§16, §17).
----
+
 
 ## 12. The Architecture
 
@@ -636,7 +635,7 @@ They are not four different complaints. They share one premise: **the value of t
 ### 14.6 What would settle it
 
 Not an argument — evidence of four specific kinds: (i) whether supervisory findings and measures in this domain are dominated by governance citations or by data-architecture citations (the 2024 guide's footnote 9 counts in governance's favour); (ii) whether restatements and sanctions cluster where no reconciliation existed, or where the rule version was wrong (the J.P. Morgan case counts in the rule-and-control direction, not the reconciliation direction); (iii) whether the supervisor's own additional checks ever catch what the bank's reconciliations did not, which would falsify §14.2; and (iv) whether banks that model their estate as a graph produce materially better lineage answers than banks that model a line — a question nobody has published an experiment on, and which is recorded here as open.
----
+
 
 ## 15. A Cymbal Bank Worked Example
 
@@ -761,7 +760,7 @@ Data-quality incidents:                 1, with severity assessment, root-cause 
 ```
 
 Twelve thousand of own funds is nothing. What is not nothing is what the amendment says: that the bank's risk-to-finance reconciliation did not catch a difference equal to 100% of a quarterly accrual, and that the defect ran for at least two reference dates. **Every restatement is a reconciliation that was not run** — and in this case the reconciliation existed, was run, and was satisfied by a mis-classification of the break, which is the same failure one link further in.
----
+
 
 ## 16. Claims Audit
 
