@@ -7,7 +7,7 @@
 > **Repository:** [github.com/jackliusr/research](https://github.com/jackliusr/research)  
 > **Primary Sources:** People's Bank of China (PBOC, 中国人民银行) payment-system operation reports and 支付体系运行总体情况 disclosures; BIS Committee on Payments and Market Infrastructures (CPMI) Red Book chapter *Payment, clearing and settlement systems in China* (2012, and successor material); IMF/World Bank assessments; the CIPS operator (cips.com.cn); 移动支付网, Finextra, Reuters and other payment-industry press  
 > **Last Updated:** 2026-09  
-> **Companion guides:** [financial_infrastructure_guide.md](financial_infrastructure_guide.md) (umbrella; owns the international RTGS/CSD/CCP comparative frame), [chinese_bank_core_systems_guide.md](chinese_bank_core_systems_guide.md) (Chinese core-banking landscape), [chinese_core_banking_vendors_guide.md](chinese_core_banking_vendors_guide.md) (vendors and connector certification), [payment_rails_guide.md](payment_rails_guide.md) (rail taxonomy and architecture), [payments_hub_guide.md](payments_hub_guide.md) (hub architecture), [singapore_fintech_payments_guide.md](singapore_fintech_payments_guide.md) (SG market), [shanghai_huateng_software_guide.md](shanghai_huateng_software_guide.md) (支付清算 message-exchange vendor deep-dive)
+> **Companion guides:** [cips_guide.md](cips_guide.md) (CIPS itself — operator and governance, the 2025 rulebook, participation, accounts and liquidity, settlement types, HKD business, 2026 statistics), [financial_infrastructure_guide.md](financial_infrastructure_guide.md) (umbrella; owns the international RTGS/CSD/CCP comparative frame), [chinese_bank_core_systems_guide.md](chinese_bank_core_systems_guide.md) (Chinese core-banking landscape), [chinese_core_banking_vendors_guide.md](chinese_core_banking_vendors_guide.md) (vendors and connector certification), [payment_rails_guide.md](payment_rails_guide.md) (rail taxonomy and architecture), [payments_hub_guide.md](payments_hub_guide.md) (hub architecture), [singapore_fintech_payments_guide.md](singapore_fintech_payments_guide.md) (SG market), [shanghai_huateng_software_guide.md](shanghai_huateng_software_guide.md) (支付清算 message-exchange vendor deep-dive)
 
 ---
 
@@ -538,6 +538,8 @@ The practical layering for a foreign bank is:
 ## 7. Cross-Border Dimension
 
 ### 7.1 CIPS: What It Is and What It Is Not
+
+> *This section is the CIPS-in-CNAPS view. CIPS as a subject in its own right — the operator and its governance, the 2025 rulebook, participation and onboarding, accounts and liquidity, the settlement types, the HKD business, the 2026 statistics — is [cips_guide.md](cips_guide.md).*
 
 The **Cross-Border Interbank Payment System (CIPS, 人民币跨境支付系统)** is China's dedicated cross-border RMB clearing and settlement system. It is **not** a CNAPS component: it is operated by a separate corporate entity — **Cross-border Interbank Payment Clearing (Shanghai) Co., Ltd. (跨境银行间支付清算有限责任公司)**, headquartered in Shanghai, referred to in the rules as the **operating institution (运营机构)** — and its domestic settlement leg runs through CNAPS. ✅ (PBOC, 《人民币跨境支付系统业务规则》, 银发〔2025〕248号)
 
