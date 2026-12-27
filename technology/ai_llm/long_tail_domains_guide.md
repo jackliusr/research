@@ -59,7 +59,7 @@ No sibling treats the **AI/LLM knowledge** reading. This guide fills that gap an
 | Instruction tuning and adapters | `technology/ai_llm/llm_instruction_tuning_guide.md` |
 | On-premises serving, cost and hardware | `technology/on_prem_llm_deployment_guide.md` |
 | Evaluation versus validation discipline | `technology/ai_llm/llm_evaluation_vs_validation_guide.md` |
-| Portfolio cost, application rationalisation, TIME-style trade-offs | `management/it_strategy_guide.md` |
+| Portfolio cost, application rationalisation, TIME-style trade-offs | `technology/it_strategy_guide.md` |
 | The legacy application tail, EOL and rationalisation | `technology/technology_lifecycle_management_guide.md` §6.1–§6.2 |
 | Domain modelling itself (bounded contexts, ubiquitous language) | `technology/domain_driven_design_guide.md` |
 | Confidence scoring, refusal and drift in production | `technology/ai_llm/llm_agents_failures_production_guide.md`, `technology/ai_llm/ai_agent_drift_guide.md` |
@@ -440,7 +440,7 @@ Every domain treated separately multiplies: indexes, prompts, evals, adapters, o
 
 - one **shared** retrieval and evaluation platform, many domain indexes ⚠;
 - one **shared** adapter/versioning discipline, many adapters ✅ (sibling guides);
-- explicit **tolerate/retire** decisions for domains whose value does not amortise — the TIME-style logic in `management/it_strategy_guide.md` ⚠ (practitioner framework; the guide should be consulted for portfolio-level mechanics).
+- explicit **tolerate/retire** decisions for domains whose value does not amortise — the TIME-style logic in `technology/it_strategy_guide.md` ⚠ (practitioner framework; the guide should be consulted for portfolio-level mechanics).
 
 ### 9.5 Anderson economics as contrast, not as method
 
@@ -587,7 +587,7 @@ This section records the readings deliberately **not** used, with the evidence a
 - **What it claims:** a small number of applications carry most of the business value, while a long tail of small, ageing, poorly-documented systems consumes disproportionate support effort and risk.
 - **Status:** ⚠ practitioner coinage and portfolio consensus — the sibling guide `technology/technology_lifecycle_management_guide.md` §6.2 marks its own long-tail distribution claims ⚠ and explicitly notes they are not one citable statistic; the same guide's §6.1 ❌/⚠ entries record workforce-age and migration-percentage figures as rules of thumb.
 - **Why set aside here:** it is about **applications**, not about **domain knowledge**; and it is already covered. `technology/domain_driven_design_guide.md` covers the DDD/bounded-context view of the same estate.
-- **Where the two views touch:** both are amortisation arguments over a head/tail split (§9.2), and both are served by explicit tolerate/retire decisions (`management/it_strategy_guide.md`) ⚠. That convergence is noted; it is not evidence that the two literatures are the same.
+- **Where the two views touch:** both are amortisation arguments over a head/tail split (§9.2), and both are served by explicit tolerate/retire decisions (`technology/it_strategy_guide.md`) ⚠. That convergence is noted; it is not evidence that the two literatures are the same.
 
 ### 12.2 Chris Anderson's economic Long Tail
 
@@ -618,7 +618,7 @@ This section records the readings deliberately **not** used, with the evidence a
 
 ## 13. Cymbal Bank Worked Example
 
-> **Illustrative only.** "Cymbal Bank" is a fictional persona used across this repository's guides (e.g. `management/management_case_study_guide.md`, `management/it_strategy_guide.md`). The domains, volumes, values and costs below are **invented for illustration** ⚠ and are not claims about any real institution, system or vendor. Nothing here is a verified statistic.
+> **Illustrative only.** "Cymbal Bank" is a fictional persona used across this repository's guides (e.g. `management/management_case_study_guide.md`, `technology/it_strategy_guide.md`). The domains, volumes, values and costs below are **invented for illustration** ⚠ and are not claims about any real institution, system or vendor. Nothing here is a verified statistic.
 
 ### 13.1 Setting
 
@@ -813,7 +813,7 @@ The following were sought and **not** confirmed at a primary source while prepar
 - **The exact numeric findings inside Elberse's HBR article** — the body is paywalled; title, author and issue were verified, the internal statistics were not ⚠.
 - **Range Loss's ICCV 2017 publication venue** — the arXiv record (v1, 28 Nov 2016) states "Submitted to CVPR, 2017" ⚠; the ICCV 2017 attribution was not verified from a proceedings source.
 - **Any specific long-tail benchmark contamination study** — the contamination concern in §10.3 is stated as a methodological risk, not as a verified finding for a named benchmark ⚠.
-- **Gartner's TIME model primary documentation** — treated throughout as a practitioner framework ⚠; consult `management/it_strategy_guide.md` for portfolio mechanics.
+- **Gartner's TIME model primary documentation** — treated throughout as a practitioner framework ⚠; consult `technology/it_strategy_guide.md` for portfolio mechanics.
 - **Enterprise-specific figures** — no bank, vendor or production statistic is asserted; the Cymbal Bank example is fictional by construction ⚠.
 
 ### 15.3 References
@@ -837,7 +837,7 @@ The following were sought and **not** confirmed at a primary source while prepar
 17. Elberse, A. (2008). "Should You Invest in the Long Tail?" *Harvard Business Review*, July–August 2008.
 18. Brynjolfsson, E., Hu, Y., Smith, M. D. "From Niches to Riches: Anatomy of the Long Tail." *MIT Sloan Management Review* (reprint #47413).
 19. Brynjolfsson, E., Hu, Y., Smith, M. D. (2003). "Consumer Surplus in the Digital Economy: Estimating the Value of Increased Product Variety at Online Booksellers." *Management Science* 49(11): 1580–1596 (as listed in reference 18).
-20. Sibling repo guides: `technology/ai_llm/fine_tuning_frameworks_comparison_guide.md`; `technology/ai_llm/rag/` (advanced RAG, vector databases, optimization, BM25/FAISS); `technology/ai_llm/llm_instruction_tuning_guide.md`; `technology/ai_llm/llm_evaluation_vs_validation_guide.md`; `technology/ai_llm/ai_agent_drift_guide.md`; `technology/ai_llm/llm_agents_failures_production_guide.md`; `technology/ai_llm/ai_governance_framework_guide.md`; `technology/on_prem_llm_deployment_guide.md`; `technology/technology_lifecycle_management_guide.md` §6.1–§6.2; `technology/domain_driven_design_guide.md`; `management/it_strategy_guide.md`; `management/management_case_study_guide.md`.
+20. Sibling repo guides: `technology/ai_llm/fine_tuning_frameworks_comparison_guide.md`; `technology/ai_llm/rag/` (advanced RAG, vector databases, optimization, BM25/FAISS); `technology/ai_llm/llm_instruction_tuning_guide.md`; `technology/ai_llm/llm_evaluation_vs_validation_guide.md`; `technology/ai_llm/ai_agent_drift_guide.md`; `technology/ai_llm/llm_agents_failures_production_guide.md`; `technology/ai_llm/ai_governance_framework_guide.md`; `technology/on_prem_llm_deployment_guide.md`; `technology/technology_lifecycle_management_guide.md` §6.1–§6.2; `technology/domain_driven_design_guide.md`; `technology/it_strategy_guide.md`; `management/management_case_study_guide.md`.
 
 ### 15.4 Closing
 

@@ -16,7 +16,7 @@ The BSC appears throughout this repository as an anchor framework; this guide is
 | Sibling guide | Where the BSC appears | What this guide adds |
 |---|---|---|
 | [mba_body_of_knowledge_guide.md](mba_body_of_knowledge_guide.md) | §3.6 — **verifies the origin**: Kaplan & Norton, "The Balanced Scorecard—Measures That Drive Performance," *HBR* 70(1), Jan–Feb 1992, pp. 71–79 | The full framework: perspectives, maps, measures, criticism, banking worked example |
-| [it_strategy_guide.md](it_strategy_guide.md) | §8 — the BSC as the **IT-value framework** (IT scorecard: financial/customer/process/learning) + a Cymbal Bank worked example (§8.2–8.3, "Step 7 — Value") | Cross-referenced heavily in §3 (maps), §4 (leading/lagging), §7 (banking) and §10 (the worked example) |
+| [it_strategy_guide.md](../technology/it_strategy_guide.md) | §8 — the BSC as the **IT-value framework** (IT scorecard: financial/customer/process/learning) + a Cymbal Bank worked example (§8.2–8.3, "Step 7 — Value") | Cross-referenced heavily in §3 (maps), §4 (leading/lagging), §7 (banking) and §10 (the worked example) |
 | [strategic_management_guide.md](strategic_management_guide.md) | §4.1 — BSC as the strategy-implementation framework + a regional-bank scorecard (§4.1.1) | The deep treatment: why the four perspectives, how strategy maps and cascading actually work, what the critics say |
 | [business_case_development_guide.md](business_case_development_guide.md) | The KPI / benefit-realisation discipline (ex-ante case → ex-post tracking) | §4 (measures) and §6 (implementation) close the loop from *justification* to *ongoing measurement* |
 | [organizational_behavior_guide.md](organizational_behavior_guide.md) | The alignment/culture angle: measurement systems shape behaviour | §2 (perspectives), §6 (implementation: the people side), §8 (gaming critique) |
@@ -51,7 +51,7 @@ The BSC appears throughout this repository as an anchor framework; this guide is
 
 - **New to the BSC:** read §1 → §2 → §3 → §4 in order (the idea, the lenses, the map, the measures), then jump straight to §10 (the worked example) and come back for machinery and critique.
 - **Preparing for a strategy/performance discussion at work:** §2, §5 and §10 are the practical core; §8 gives you the questions to ask when someone presents a scorecard.
-- **Building an IT or unit scorecard:** start from [it_strategy_guide.md](it_strategy_guide.md) §8 (the IT-value frame) and use this guide's §3.5 (build a map first) and §4.4 (measure hygiene) as the method.
+- **Building an IT or unit scorecard:** start from [it_strategy_guide.md](../technology/it_strategy_guide.md) §8 (the IT-value frame) and use this guide's §3.5 (build a map first) and §4.4 (measure hygiene) as the method.
 - **Revision:** the bold claims in each section are the examinable core; the tables are the one-page summaries of each section; §11 compresses the whole guide; §13 tells you what is verified versus flagged.
 - **Reading time:** ~45 minutes cover-to-cover; §10 + §11 alone in ~10 minutes.
 
@@ -69,7 +69,7 @@ What the 1992 article actually argued (from the primary text):
 - **The problem it attacked:** traditional financial accounting measures (ROI, earnings-per-share) "worked well for the industrial era" but give **misleading signals for continuous improvement and innovation** — the activities the information-age competitive environment demands.
 - **The non-negotiable complement:** "The balanced scorecard includes financial measures that tell the results of actions already taken. And it complements the financial measures with operational measures on customer satisfaction, internal processes, and the organization's innovation and improvement activities—operational measures that are the **drivers of future financial performance**." The BSC was never "drop the financials" — it was "stop flying on one instrument."
 - **The cockpit metaphor:** managing a complex organization is like flying an airplane: "Reliance on one instrument can be fatal." The scorecard is the dials and indicators in the cockpit.
-- **The provenance:** the scorecard emerged from "a year-long research project with **12 companies** at the leading edge of performance measurement" — a 1990 multi-company study run with the Nolan Norton Institute (its 1991 report preceded the article; cross-ref [it_strategy_guide.md](it_strategy_guide.md) §8.2, which verifies the same provenance).
+- **The provenance:** the scorecard emerged from "a year-long research project with **12 companies** at the leading edge of performance measurement" — a 1990 multi-company study run with the Nolan Norton Institute (its 1991 report preceded the article; cross-ref [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.2, which verifies the same provenance).
 - **The early-technology lineage (flagged):** per the Wikipedia treatment of the BSC's history, a "corporate scorecard" design at Analog Devices by Art Schneiderman (1987) and the French engineers' *tableau de bord* ("dashboard") tradition were antecedents; Schneiderman participated in the 1990 study. This is secondary-source attribution — flagged, not re-verified against primary documents this edition.
 
 The origin story therefore has three beats this guide will develop across the next sections:
@@ -97,7 +97,7 @@ The 1993 follow-up, "Putting the Balanced Scorecard to Work" (*HBR*, September�
 | **Name** | Balanced Scorecard (BSC) — "balanced" because it holds financial and non-financial, external and internal, lagging and leading measures in one frame |
 | **Creators** | Robert S. Kaplan (HBS accounting professor) and David P. Norton (Nolan, Norton & Co. / later Palladium) |
 | **Origin** | *HBR* 70(1), January–February 1992, pp. 71–79 — "The Balanced Scorecard—Measures That Drive Performance" (verified, doubly: sibling §3.6 + HBR archive this edition) |
-| **Provenance** | 1990–91 multi-company research project with 12 companies at the leading edge of performance measurement (Nolan Norton Institute; cross-ref [it_strategy_guide.md](it_strategy_guide.md) §8.2) |
+| **Provenance** | 1990–91 multi-company research project with 12 companies at the leading edge of performance measurement (Nolan Norton Institute; cross-ref [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.2) |
 | **Core move** | One financial measure set is insufficient; view performance through four perspectives: financial, customer, internal process, learning & growth (verified, 1992 text) |
 | **Core promise** | "What you measure is what you get" — the measure set *drives* behaviour, so design it to drive strategy (verified, 1992 text) |
 | **Core metaphor** | The airplane cockpit: many instruments, none sufficient alone; "reliance on one instrument can be fatal" (verified, 1992 text) |
@@ -136,7 +136,7 @@ The four perspectives are **verified at the primary source** (the 1992 article's
 3. **Can we continue to improve and create value?** — the *innovation and learning* perspective
 4. **How do we look to shareholders?** — the *financial* perspective
 
-The 1996 article confirmed the settled names: the scorecard "supplemented traditional financial measures with criteria that measured performance from three additional perspectives—those of **customers, internal business processes, and learning and growth**" (verified, 1996 reprint text). The sibling guides carry the same verified list: [mba_body_of_knowledge_guide.md](mba_body_of_knowledge_guide.md) §3.6 and [it_strategy_guide.md](it_strategy_guide.md) §8.2–8.3 (financial, customer, internal process, learning & growth), and the Balanced Scorecard Institute's current exposition (consulted this edition) keeps the same four with the fourth renamed "Organizational Capacity" in its *Nine Steps to Success* methodology — a deliberate practitioner evolution, flagged as such (see §9).
+The 1996 article confirmed the settled names: the scorecard "supplemented traditional financial measures with criteria that measured performance from three additional perspectives—those of **customers, internal business processes, and learning and growth**" (verified, 1996 reprint text). The sibling guides carry the same verified list: [mba_body_of_knowledge_guide.md](mba_body_of_knowledge_guide.md) §3.6 and [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.2–8.3 (financial, customer, internal process, learning & growth), and the Balanced Scorecard Institute's current exposition (consulted this edition) keeps the same four with the fourth renamed "Organizational Capacity" in its *Nine Steps to Success* methodology — a deliberate practitioner evolution, flagged as such (see §9).
 
 ### 2.2 The Financial Perspective — "How do we look to shareholders?"
 
@@ -152,7 +152,7 @@ Customer measures "must be translated into measures of what the company must do 
 
 ### 2.5 The Learning and Growth Perspective — "Can we continue to improve and create value?"
 
-The innovation-and-learning perspective (1992 name; "learning and growth" settled by 1996) covers "the organization's innovation and improvement activities" — the capacity that makes future financial performance possible. This is the perspective that most directly captures the **intangible assets** the information age runs on: employee skills, information systems, climate/culture, and the ability to launch new products and improve processes. In the causal chain it is the *root*: it drives internal processes, which drive customer outcomes, which drive financial results (cross-ref [it_strategy_guide.md](it_strategy_guide.md) §8.3's learning-and-growth row: modern skills, attrition, capability maturity, architecture obsolescence — the "future capability stock").
+The innovation-and-learning perspective (1992 name; "learning and growth" settled by 1996) covers "the organization's innovation and improvement activities" — the capacity that makes future financial performance possible. This is the perspective that most directly captures the **intangible assets** the information age runs on: employee skills, information systems, climate/culture, and the ability to launch new products and improve processes. In the causal chain it is the *root*: it drives internal processes, which drive customer outcomes, which drive financial results (cross-ref [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.3's learning-and-growth row: modern skills, attrition, capability maturity, architecture obsolescence — the "future capability stock").
 
 ### 2.6 The Perspectives Table
 
@@ -255,7 +255,7 @@ Read bottom-up: certification, platforms and bench produce the process outcomes 
 
 ### 4.1 Verification: Lagging vs Leading
 
-The lagging/leading distinction is **verified at the primary source**. The 1992 article: "The balanced scorecard includes financial measures that tell the **results of actions already taken** [lagging outcomes]. And it complements the financial measures with operational measures … that are the **drivers of future financial performance** [leading drivers]." The 1996 reprint's Editor's Note says the same thing in one line: "These nonfinancial metrics are so valuable mainly because they **predict future financial performance** rather than simply report what's already happened." The sibling repo treatment is consistent: [it_strategy_guide.md](it_strategy_guide.md) §8.5 ("Mix leading and lagging. Lagging indicators … confirm the past; leading indicators … predict the future. A scorecard of only lagging indicators is a rear-view mirror") — cross-ref.
+The lagging/leading distinction is **verified at the primary source**. The 1992 article: "The balanced scorecard includes financial measures that tell the **results of actions already taken** [lagging outcomes]. And it complements the financial measures with operational measures … that are the **drivers of future financial performance** [leading drivers]." The 1996 reprint's Editor's Note says the same thing in one line: "These nonfinancial metrics are so valuable mainly because they **predict future financial performance** rather than simply report what's already happened." The sibling repo treatment is consistent: [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.5 ("Mix leading and lagging. Lagging indicators … confirm the past; leading indicators … predict the future. A scorecard of only lagging indicators is a rear-view mirror") — cross-ref.
 
 - **Lagging (outcome) measures** report results after the fact: profit, revenue, NPS, NPL ratio. They are the *destination* — but by the time a lagging measure moves, the causes are history.
 - **Leading (driver) measures** predict future outcomes: training hours, skills coverage, release frequency, early-warning triggers, first-call resolution. They are the *steering wheel* — but a leading measure with no proven link to an outcome is just activity.
@@ -278,10 +278,10 @@ The 1996 article's vocabulary distinguishes **outcome measures** (e.g. profitabi
 ### 4.4 Measure Hygiene (verified 1992 + BSI + practice)
 
 - **Few, critical, strategic.** "Companies rarely suffer from having too few measures. More commonly, they keep adding measures … The balanced scorecard forces managers to focus on the handful of measures that are most critical" (1992). The BSI's current guidance adds the KPI test: objective, time-bound, focused on results not activities, widely understood.
-- **Every measure must trace to a strategy-map objective.** If a metric cannot be traced to an objective on the map, it does not belong (cross-ref [it_strategy_guide.md](it_strategy_guide.md) §8.5's rule: "if a metric cannot be traced, drop it").
+- **Every measure must trace to a strategy-map objective.** If a metric cannot be traced to an objective on the map, it does not belong (cross-ref [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.5's rule: "if a metric cannot be traced, drop it").
 - **Targets and initiatives complete the line.** A measure without a target is decoration; a target without an initiative is a wish (this is the objective–measure–target–initiative row structure used throughout §10).
 - **Guard against suboptimization.** "Even the best objective can be achieved badly" (1992): time-to-market can improve by managing introductions *or* by releasing only incrementally different products; output can rise on easy low-margin mix. The scorecard's four-perspective simultaneity is the guard.
-- **The benefit-realisation loop (cross-ref).** Business-case targets (ex-ante, [business_case_development_guide.md](business_case_development_guide.md)) must meet post-implementation review and ongoing benefit tracking — the ex-post half of the same discipline ([it_strategy_guide.md](it_strategy_guide.md) §8.5).
+- **The benefit-realisation loop (cross-ref).** Business-case targets (ex-ante, [business_case_development_guide.md](business_case_development_guide.md)) must meet post-implementation review and ongoing benefit tracking — the ex-post half of the same discipline ([it_strategy_guide.md](../technology/it_strategy_guide.md) §8.5).
 
 ### 4.5 Target-Setting and Stretch (verified, 1996 + practice)
 
@@ -307,7 +307,7 @@ Cascading is **verified at the 1996 primary source and the BSI methodology**:
 ### 5.2 How Cascading Works
 
 - **Tier 1 — enterprise/corporate:** the firm-wide strategy map and scorecard. Everything below must trace to it.
-- **Tier 2 — business units, support units, departments:** each unit derives its own scorecard from the enterprise objectives that *its* work serves (e.g. a Markets unit, a Trade Finance unit, an IT department — see [it_strategy_guide.md](it_strategy_guide.md) §8 for the IT-unit variant). Objectives translate, they do not copy: the corporate "improve cost-to-income" becomes the IT unit's "reduce unit cost per transaction" and the branch network's "reduce branch cost per customer".
+- **Tier 2 — business units, support units, departments:** each unit derives its own scorecard from the enterprise objectives that *its* work serves (e.g. a Markets unit, a Trade Finance unit, an IT department — see [it_strategy_guide.md](../technology/it_strategy_guide.md) §8 for the IT-unit variant). Objectives translate, they do not copy: the corporate "improve cost-to-income" becomes the IT unit's "reduce unit cost per transaction" and the branch network's "reduce branch cost per customer".
 - **Tier 3 — teams and individuals:** team scorecards and "personal scorecards" tied to performance and compensation (1996). The individual sees *their* productivity's contribution to the strategy — the mechanism behind the 1996 claim that "individual employees understand how their own productivity supports the overall strategy."
 - **The alignment test:** the cascaded scorecards must be *consistent* in direction (BSI: "focus across all levels … that is consistent") while remaining *relevant* at each level — a Tier-3 scorecard that copies Tier-1 measures wholesale is a poster, not a cascade.
 - **Bottom-up input is part of the design:** the 1996 article describes a company that deliberately involved three layers of management — the senior group set financial and customer objectives, then "mobilized the talent and information in the next two levels" to formulate the internal-process and learning-and-growth objectives that would drive them. Cascading is negotiation, not dictation (the same spirit as Hoshin Kanri's catchball — cross-ref [strategic_management_guide.md](strategic_management_guide.md) §4.3).
@@ -322,8 +322,8 @@ Cascading is **verified at the 1996 primary source and the BSI methodology**:
 
 ### 5.4 Cascading Pitfalls
 
-- **The poster cascade:** Tier-2/3 scorecards that restate Tier-1 measures without translation — alignment theatre (cross-ref [it_strategy_guide.md](it_strategy_guide.md) §8.4's "reporting exercise nobody reads" warning).
-- **The attribution trap:** a unit cannot own an outcome it does not control. Cascading must allocate *drivers* to units and keep *outcomes* at the level where accountability is real ("Attribution is a governance act, not a measurement act" — [it_strategy_guide.md](it_strategy_guide.md) §8.4).
+- **The poster cascade:** Tier-2/3 scorecards that restate Tier-1 measures without translation — alignment theatre (cross-ref [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.4's "reporting exercise nobody reads" warning).
+- **The attribution trap:** a unit cannot own an outcome it does not control. Cascading must allocate *drivers* to units and keep *outcomes* at the level where accountability is real ("Attribution is a governance act, not a measurement act" — [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.4).
 - **Local optimisation:** a unit hitting its own targets at the expense of another unit's (the 1992 suboptimization warning, now between units). The enterprise map exists precisely to expose this.
 - **Incentive distortion:** tying pay to a few measures invites gaming — the Jensen critique (§8.3) bites hardest exactly here.
 
@@ -333,7 +333,7 @@ The enterprise objectives from §10.2, translated for three units:
 
 | Enterprise objective (Tier 1) | Global Markets (Tier 2) | Trade Finance (Tier 2) | IT / Operations (Tier 2) |
 |---|---|---|---|
-| RoTE > 12% | Desk-level RoTE; VaR limit adherence; funding cost per desk | NBI per trade; cost per transaction | Unit cost per transaction; run-the-bank vs change-the-bank split (§8.4 in [it_strategy_guide.md](it_strategy_guide.md)) |
+| RoTE > 12% | Desk-level RoTE; VaR limit adherence; funding cost per desk | NBI per trade; cost per transaction | Unit cost per transaction; run-the-bank vs change-the-bank split (§8.4 in [it_strategy_guide.md](../technology/it_strategy_guide.md)) |
 | Client NPS +15 | e-trading adoption; execution quality (slippage) | Onboarding time; exception rate | System availability; MTTR; SLA attainment |
 | Loan decision < 48h | — | Decision time for trade facilities | Workflow engine latency; credit-scoring model uptime |
 | STP 85% | Algo STP rate | STP rate (documentary + open account) | Integration latency (T+0 data); change-failure rate |
@@ -370,7 +370,7 @@ The 1996 article also verifies the *pace*: National Insurance built its system "
 
 - **Senior-manager involvement is non-negotiable (verified, 1992 text):** "the project participants found that they could not implement the balanced scorecard without the involvement of the senior managers who have the most complete picture of the company's vision and priorities. This was revealing because most existing performance measurement systems have been designed and overseen by financial experts."
 - **Design by the users, not by consultants (flagged, via the Wikipedia treatment of the BSC's history):** Arthur Schneiderman's 1999 article "Why Balanced Scorecards Fail" (Journal of Strategic Performance Measurement, January) argued many early failures came from scorecards "designed remotely by consultants" — managers who were not involved did not trust the design and did not engage. Secondary-source attribution; the 1999 article itself was not consulted this edition.
-- **The metric-tracing rule (cross-ref):** every measure traces to a strategy-map objective; untraceable measures get dropped ([it_strategy_guide.md](it_strategy_guide.md) §8.5).
+- **The metric-tracing rule (cross-ref):** every measure traces to a strategy-map objective; untraceable measures get dropped ([it_strategy_guide.md](../technology/it_strategy_guide.md) §8.5).
 - **Evidence of effectiveness (verified via the Wikipedia treatment):** Ittner, Larcker & Randall (2003), "Performance implications of strategic performance measurement in financial services firms," *Accounting, Organizations and Society* 28(7): 715–741, is the canonical empirical study demonstrating a link between BSC-style measurement use and better decision making/performance in financial-services firms — the closest the literature gets to a bank-specific validation.
 
 ### 6.4 The Implementation Checklist (the 1996 processes made operational)
@@ -390,7 +390,7 @@ The 1996 article also verifies the *pace*: National Insurance built its system "
 
 ### 7.1 Verification
 
-Banking is not an afterthought in the BSC canon — the **1996 article's running example is a bank**: **Metro Bank** ("not its real name"), "the result of a merger of two competitors," whose strategy was "to provide superior service to targeted customers" (verified, 1996 reprint text — the full Metro Bank narrative is in §2.1/§6.1). The 1996 article's "How One Company Built a Strategic Management System" exhibit tracked National Insurance (an insurer), and the causal-chain exhibit is drawn from the same banking/insurance material. The empirical anchor is Ittner, Larcker & Randall 2003 (financial services firms, §6.3). The repo's own banking treatment mirrors this: [strategic_management_guide.md](strategic_management_guide.md) §4.1.1 carries a regional-bank scorecard ("Cymbal Bank–style") and [it_strategy_guide.md](it_strategy_guide.md) §8.2–8.3 builds the IT scorecard for a bank — cross-ref both heavily.
+Banking is not an afterthought in the BSC canon — the **1996 article's running example is a bank**: **Metro Bank** ("not its real name"), "the result of a merger of two competitors," whose strategy was "to provide superior service to targeted customers" (verified, 1996 reprint text — the full Metro Bank narrative is in §2.1/§6.1). The 1996 article's "How One Company Built a Strategic Management System" exhibit tracked National Insurance (an insurer), and the causal-chain exhibit is drawn from the same banking/insurance material. The empirical anchor is Ittner, Larcker & Randall 2003 (financial services firms, §6.3). The repo's own banking treatment mirrors this: [strategic_management_guide.md](strategic_management_guide.md) §4.1.1 carries a regional-bank scorecard ("Cymbal Bank–style") and [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.2–8.3 builds the IT scorecard for a bank — cross-ref both heavily.
 
 ### 7.2 Why the BSC Fits Banking
 
@@ -405,7 +405,7 @@ Banking is not an afterthought in the BSC canon — the **1996 article's running
 |---|---|---|---|
 | **Financial** | Improve profitability; grow net banking income; optimise cost base | ROE / RoTE, revenue growth, cost-to-income ratio, NPL ratio | [strategic_management_guide.md](strategic_management_guide.md) §4.1.1; [../banking/universal_banking_model_guide.md](../banking/universal_banking_model_guide.md) |
 | **Customer** | Increase loyalty; grow the SME segment; improve digital experience | NPS, retention, market share, digital adoption, cross-sell per client | [../banking/capital_markets_architecture_guide.md](../banking/capital_markets_architecture_guide.md) (client coverage models) |
-| **Internal process** | Accelerate loan approvals; strengthen risk management; improve operational efficiency | Loan decision time, STP rate, NPL ratio, early-warning coverage, KYC/onboarding time | [it_strategy_guide.md](it_strategy_guide.md) §8.3 (process row); [../banking/credit_agricole_software_systems_guide.md](../banking/credit_agricole_software_systems_guide.md) |
+| **Internal process** | Accelerate loan approvals; strengthen risk management; improve operational efficiency | Loan decision time, STP rate, NPL ratio, early-warning coverage, KYC/onboarding time | [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.3 (process row); [../banking/credit_agricole_software_systems_guide.md](../banking/credit_agricole_software_systems_guide.md) |
 | **Learning & growth** | Build digital capabilities; enhance the leadership bench; foster innovation culture | % staff digitally certified, succession coverage, training hours, idea rate, attrition | [the_managers_path_research.md](the_managers_path_research.md); [grow_team_guide.md](grow_team_guide.md) |
 
 ### 7.4 The Branch-Level Scorecard (verified pattern, banking practice)
@@ -486,7 +486,7 @@ The evolution is **verified against the Wikipedia treatment of the BSC's history
 | Year | Artifact | What changed | Verification |
 |---|---|---|---|
 | 1987 | Analog Devices "corporate scorecard" (Art Schneiderman) | Antecedent design, similar to what became "first-generation" BSC | Wikipedia treatment (flagged — secondary source) |
-| 1990–91 | Kaplan-led research study with Nolan-Norton; 12 companies | The empirical base; the 1991 Nolan Norton Institute report precedes the article | Verified (1992 article text + [it_strategy_guide.md](it_strategy_guide.md) §8.2) |
+| 1990–91 | Kaplan-led research study with Nolan-Norton; 12 companies | The empirical base; the 1991 Nolan Norton Institute report precedes the article | Verified (1992 article text + [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.2) |
 | **1992** | HBR article, "The Balanced Scorecard—Measures That Drive Performance" | The four perspectives; measurement system | **Verified** (HBR archive + sibling §3.6) |
 | 1993 | HBR article, "Putting the Balanced Scorecard to Work" | Four characteristics; "more than a measurement system" | Verified (1996 reprint's Further Reading) |
 | **1996** | HBR article, "Using the BSC as a Strategic Management System" + the 1996 book *The Balanced Scorecard* | From measurement system → **strategic management system**; four management processes | **Verified** (reprint R0707M full text this edition) |
@@ -528,7 +528,7 @@ The BSC's evolution now runs parallel to — and increasingly merges with — th
 - **The BSC is, by definition, low-tech:** "typically no more than about 20 measures … easily reported manually (on paper, or using simple office software)" (verified via the Wikipedia treatment, citing Adams, Neely & Kennerley 2007). Most scorecards in the 2GC survey are still reported via ad hoc means — email, phone, office suites.
 - **Dedicated BSC software** automates report production, multi-scorecard coordination and cascaded roll-ups — used mainly where several scorecards must interlock (the 2GC survey's finding, reported via Wikipedia).
 - **The modern estate** has absorbed the BSC into the broader performance-management stack: strategy-execution platforms, dashboard/BI tools (the cockpit metaphor made literal — see "dashboard" in §12), and the EPM/CPM suites. Specific vendor names and market shares were **not** re-verified this edition — treat any vendor claim as unverified.
-- **The honest rule** (cross-ref [it_strategy_guide.md](it_strategy_guide.md) §8.4): the tool is the *reporting* layer; the *discipline* — traceable measures, tested causality, closed review loops — is the scorecard. Software cannot save a scorecard whose measures do not trace to the map.
+- **The honest rule** (cross-ref [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.4): the tool is the *reporting* layer; the *discipline* — traceable measures, tested causality, closed review loops — is the scorecard. Software cannot save a scorecard whose measures do not trace to the map.
 
 ---
 
@@ -536,7 +536,7 @@ The BSC's evolution now runs parallel to — and increasingly merges with — th
 
 ### 10.1 The Scenario (fictional composite — the familiar context)
 
-**"Meridian Bank Asia"** is a fictional composite in the Cymbal Bank mould — a universal/corporate-and-investment bank with regional headquarters in Singapore: corporate banking (loans, trade finance, cash management), global markets (FX, rates, structured products), and a growing transaction-banking franchise — the business lines documented in this repo's banking cluster ([../banking/capital_markets_architecture_guide.md](../banking/capital_markets_architecture_guide.md), [../banking/universal_banking_model_guide.md](../banking/universal_banking_model_guide.md)). It is a *unification*-flavoured bank: one client view, shared platforms, heavy regulation, and a board that wants both growth and cost discipline. The scenario mirrors the sibling worked examples on purpose — [strategic_management_guide.md](strategic_management_guide.md) §4.1.1 (regional bank) and [it_strategy_guide.md](it_strategy_guide.md) §8/§10 (the Cymbal Bank IT transformation) — so the three guides can be read as one case at three levels: strategy, IT, and performance measurement.
+**"Meridian Bank Asia"** is a fictional composite in the Cymbal Bank mould — a universal/corporate-and-investment bank with regional headquarters in Singapore: corporate banking (loans, trade finance, cash management), global markets (FX, rates, structured products), and a growing transaction-banking franchise — the business lines documented in this repo's banking cluster ([../banking/capital_markets_architecture_guide.md](../banking/capital_markets_architecture_guide.md), [../banking/universal_banking_model_guide.md](../banking/universal_banking_model_guide.md)). It is a *unification*-flavoured bank: one client view, shared platforms, heavy regulation, and a board that wants both growth and cost discipline. The scenario mirrors the sibling worked examples on purpose — [strategic_management_guide.md](strategic_management_guide.md) §4.1.1 (regional bank) and [it_strategy_guide.md](../technology/it_strategy_guide.md) §8/§10 (the Cymbal Bank IT transformation) — so the three guides can be read as one case at three levels: strategy, IT, and performance measurement.
 
 **The strategy statement (one sentence, 1996-style):** *"To be the region's most trusted corporate and investment bank — superior service to targeted corporate and institutional clients, powered by digital operations and the deepest client franchise in the region."*
 
@@ -563,7 +563,7 @@ Each row is one line of the scorecard: **objective (from the map) → measure �
 | L&G | Modernise the platform | Architecture obsolescence index (% systems on supported versions); release frequency | 100% supported; monthly releases | Platform modernisation portfolio | Leading |
 | L&G | Foster an innovation culture | Ideas per employee per year; % ideas piloted | 2 ideas/employee/yr; 10% piloted | Innovation lab; hackathons | Leading |
 
-(Cross-ref [strategic_management_guide.md](strategic_management_guide.md) §4.1.1 for the sibling version of this table and [it_strategy_guide.md](it_strategy_guide.md) §8.3/§10 "Step 7 — Value" for the IT-unit version with 3-year targets.)
+(Cross-ref [strategic_management_guide.md](strategic_management_guide.md) §4.1.1 for the sibling version of this table and [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.3/§10 "Step 7 — Value" for the IT-unit version with 3-year targets.)
 
 ### 10.3 The Strategy Map, Read Back (cause-and-effect, §3)
 
@@ -576,7 +576,7 @@ Each row is one line of the scorecard: **objective (from the map) → measure �
 ### 10.4 Cascading the Meridian Scorecard (Tier sketch, §5)
 
 - **Tier 1 — Bank:** the table above.
-- **Tier 2 — Business lines:** Global Markets (RoTE by desk, VaR limit adherence, e-trading adoption, algos STP); Trade Finance (STP rate, onboarding time, NPS of trade clients); IT (unit cost per transaction, availability, time-to-market, skills coverage — the [it_strategy_guide.md](it_strategy_guide.md) §8.3 table); Singapore branch/coverage network (cost per client, digital adoption in catchment).
+- **Tier 2 — Business lines:** Global Markets (RoTE by desk, VaR limit adherence, e-trading adoption, algos STP); Trade Finance (STP rate, onboarding time, NPS of trade clients); IT (unit cost per transaction, availability, time-to-market, skills coverage — the [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.3 table); Singapore branch/coverage network (cost per client, digital adoption in catchment).
 - **Tier 3 — Teams/individuals:** RMs (portfolio NPS, cross-sell per client, coverage calls); credit analysts (decision time, quality of early-warning flags); engineers (release frequency, change-failure rate). Personal scorecards tie to performance and compensation, per the 1996 "communicating and linking" process.
 
 ### 10.5 The Lessons (what the worked example exists to show)
@@ -599,12 +599,12 @@ The scorecard only works if something *happens* on a rhythm. A workable Meridian
 | **Annual** | Strategy reaffirmation or revision: targets recalibrated, initiatives re-prioritised, map updated | Board + Exco | Translating the vision, restarted; double-loop learning |
 | **On trigger** | Any disconfirming evidence (NPS drops while drivers improve; NPL rises with no warning fired) | Exco immediately | The 1996 "early warning" logic — treat it as a theory failure, not a numbers miss |
 
-Governance rules: one owner per measure (attribution is a governance act — [it_strategy_guide.md](it_strategy_guide.md) §8.4); every initiative has a named sponsor and a benefit-realisation review at 90 days (cross-ref [business_case_development_guide.md](business_case_development_guide.md)); and the quarterly review asks the Norreklit question out loud — *"which causal link are we assuming, and what would disconfirm it?"*
+Governance rules: one owner per measure (attribution is a governance act — [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.4); every initiative has a named sponsor and a benefit-realisation review at 90 days (cross-ref [business_case_development_guide.md](business_case_development_guide.md)); and the quarterly review asks the Norreklit question out loud — *"which causal link are we assuming, and what would disconfirm it?"*
 
 ### 10.7 What Success Looks Like (and What It Does Not)
 
 - **Success:** a one-page scorecard that a new hire can read and say "I know what we are trying to do, and I know which line is mine" (the 1996 "strategy in a bottle" ideal); a quarterly meeting where someone *changes the strategy* on the evidence (double-loop learning); a budget that visibly follows the targets.
-- **Not success:** a beautifully rendered dashboard nobody reviews (the "reporting exercise nobody reads" failure — [it_strategy_guide.md](it_strategy_guide.md) §8.4); a scorecard where every measure is green because targets were set to be safe; a cascade where Tier 3 employees cannot name their Tier-1 objective.
+- **Not success:** a beautifully rendered dashboard nobody reviews (the "reporting exercise nobody reads" failure — [it_strategy_guide.md](../technology/it_strategy_guide.md) §8.4); a scorecard where every measure is green because targets were set to be safe; a cascade where Tier 3 employees cannot name their Tier-1 objective.
 
 ### 10.8 The Board Pack — Presenting the One-Pager
 
@@ -696,7 +696,7 @@ Rules of the template: no more than ~20 measures in total (1992's "handful"); at
 - **Norreklit 2000** and **Jensen 2001** citations: via the Wikipedia treatment's reference list (full bibliographic details, DOIs — see §8.1).
 - **BSI practice canon:** the Four Perspectives page, the Strategy Map page, and the Cascading page (balancedscorecard.org, consulted this edition): Tier 1/2/3, organizational-capacity rename, 12–18 objectives, public-sector inversion.
 - **Integrated reporting:** Wikipedia treatment — IIRC framework definition, 2009 origins, 2021 VRF, 2022 ISSB consolidation.
-- **Sibling cross-refs:** [mba_body_of_knowledge_guide.md](mba_body_of_knowledge_guide.md) §3.6 (origin), [it_strategy_guide.md](it_strategy_guide.md) §8 (IT scorecard + leading/lagging), [strategic_management_guide.md](strategic_management_guide.md) §4.1 (banking scorecard), [business_case_development_guide.md](business_case_development_guide.md) (benefit realisation).
+- **Sibling cross-refs:** [mba_body_of_knowledge_guide.md](mba_body_of_knowledge_guide.md) §3.6 (origin), [it_strategy_guide.md](../technology/it_strategy_guide.md) §8 (IT scorecard + leading/lagging), [strategic_management_guide.md](strategic_management_guide.md) §4.1 (banking scorecard), [business_case_development_guide.md](business_case_development_guide.md) (benefit realisation).
 
 ### What is flagged (not re-verified this edition)
 
@@ -713,7 +713,7 @@ Rules of the template: no more than ~20 measures in total (1992's "handful"); at
 - **Full reprints read this edition:** the 1992 article reprint (reprint 92105, steinbeis-bi.de PDF) — the four questions, ECI case, cockpit metaphor, measure-proliferation warning; the 1996 article reprint (R0707M, Microsoft-hosted PDF) — the four management processes, Metro Bank, National Insurance, strategic learning.
 - **Balanced Scorecard Institute (balancedscorecard.org, consulted this edition):** "The Four Perspectives of the Balanced Scorecard"; "About Strategy Mapping"; "Cascading Creating Alignment"; the *Nine Steps to Success* references.
 - **Wikipedia (consulted this edition):** "Balanced scorecard" (history, criticism, software, 2GC 2020 survey figures, Norreklit/Jensen/Ittner citations); "Integrated reporting" (IIRC history, VRF 2021, ISSB 2022).
-- **Sibling repo guides (cross-referenced, not re-researched):** [mba_body_of_knowledge_guide.md](mba_body_of_knowledge_guide.md) §3.6; [it_strategy_guide.md](it_strategy_guide.md) §8; [strategic_management_guide.md](strategic_management_guide.md) §4.1–4.3; [business_case_development_guide.md](business_case_development_guide.md); [organizational_behavior_guide.md](organizational_behavior_guide.md); [management_consulting_skills_guide.md](management_consulting_skills_guide.md); [mckinsey_approach_guide.md](mckinsey_approach_guide.md); the banking and technology clusters listed in the header.
+- **Sibling repo guides (cross-referenced, not re-researched):** [mba_body_of_knowledge_guide.md](mba_body_of_knowledge_guide.md) §3.6; [it_strategy_guide.md](../technology/it_strategy_guide.md) §8; [strategic_management_guide.md](strategic_management_guide.md) §4.1–4.3; [business_case_development_guide.md](business_case_development_guide.md); [organizational_behavior_guide.md](organizational_behavior_guide.md); [management_consulting_skills_guide.md](management_consulting_skills_guide.md); [mckinsey_approach_guide.md](mckinsey_approach_guide.md); the banking and technology clusters listed in the header.
 
 ### The one-sentence provenance statement
 

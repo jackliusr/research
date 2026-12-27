@@ -947,7 +947,7 @@ Stated plainly, because a guide that reports only its successes is not an audit 
 | `schema_evolution_data_drift_guide.md` | Schema-change discipline under a distributed DDL freeze (§4.3) |
 | `ibm_mq_disaster_recovery_guide.md` | DR framing adjacent to §9.3 |
 | `../management/vendor_management_guide.md` | Vendor-risk scoring and exit planning (§11.4) |
-| `../management/it_strategy_guide.md` | IT strategy framing for a platform-replacement business case |
+| `it_strategy_guide.md` | IT strategy framing for a platform-replacement business case |
 | `../banking/risk_data_aggregation_guide.md` | Data-side risk aggregation framing (§11.4) |
 | `../banking/end_to_end_banking_processes.md`, `../banking/policy_administration_systems_guide.md` | Domain context for the banking workloads in §11.1 |
 | `../banking/bian_cash_management_domains_guide.md`, `../banking/treasury_alm_guide.md` | Cash-management and treasury domain context where OLTP-class workloads live |
