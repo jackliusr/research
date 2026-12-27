@@ -535,7 +535,7 @@ graph TD
 - The Open Group. *The TOGAF Standard, 10th Edition — Fundamental Content* (2022, updated 2025)
 - The Open Group. *The TOGAF Standard, 10th Edition — ADM Practitioners' Guide* (2025 Update)
 - The Open Group. *TOGAF Series Guides* (Agile, Digital, Business Architecture, Security, ArchiMate)
-- The Open Group. *ArchiMate 3.2 Specification* (2023)
+- The Open Group. *ArchiMate 3.2 Specification* (19 Oct 2022)
 
 ### Banking-Specific
 - BCBS 239 — Principles for Effective Risk Data Aggregation and Risk Reporting (2013)
