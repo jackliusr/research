@@ -62,7 +62,7 @@ That single design choice is what makes CIPS a wholesale FMI rather than a close
 ### 1.4 What CIPS Is, in One Paragraph a Banker Would Accept
 
 CIPS is the PBOC-approved wholesale system for cross-border and offshore RMB clearing and settlement, operated by a company — 跨境银行间支付清算有限责任公司 (CIPS Co., Ltd., 跨境清算公司) — rather than by a PBOC department. A direct participant holds one zero-balance CIPS account and a CIPS bank code; it prefunds that account each session through HVPS from its own PBOC clearing account or from a funds custodian bank's if it has none; payments it initiates one by one settle in real time gross against that prefunded balance, batches net on a timetable the operator can change with same-day effect, and whatever is left or queued is swept back to the PBOC account at the day-end of each session. Because the money is PBOC money and never CIPS's own, CIPS is a wholesale FMI with no credit risk of its own — and a liquidity and calendar dependency on the domestic system that no amount of 24-hour messaging removes. ✅ (了解CIPS; 规则 Articles 5–10, 17–19; 操作指引 Parts 1, 3, 4)
----
+
 
 ## 2. What CIPS Is and What It Is Not
 
