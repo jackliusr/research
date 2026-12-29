@@ -666,7 +666,7 @@ If Cymbal Bank instead *abandons* timed-out actions rather than re-presenting th
 | Escalation rate | Escalations/month | Per business day | Reviewer-hours/day @12 min | Reviewers @8 h | Timeout share with 6 reviewers |
 |---|---|---|---|---|---|
 | **1%** | 2,400 | 114.3 | 22.9 | **2.9** | 0% (capacity surplus) |
-| **2%** | 4,800 | 228.6 | 45.7 | **5.7** | ~2% (capacity 30/h vs arrivals 28.6/h) |
+| **2%** | 4,800 | 228.6 | 45.7 | **5.7** | ~5% (capacity 240/day vs arrivals 228.6/day; 30/h vs 28.6/h) |
 | **5%** | 12,000 | 571.4 | 114.3 | **14.3** | **58%** |
 | **8%** | 19,200 | 914.3 | 182.9 | **22.9** | **74%** |
 

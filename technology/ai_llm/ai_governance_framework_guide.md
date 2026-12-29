@@ -653,7 +653,7 @@ Status legend: ✅ verified at a primary source during this pass · ⚠ partiall
 | 19 | SR 11-7 lineage: 2011 Federal Reserve guidance + OCC 2011-12; development soundness / independent validation / governance expectations | ✅ | Long-standing supervisory guidance; deep treatment cross-referenced in repo guides ([../../banking/risk_management_models_guide.md](../../banking/risk_management_models_guide.md) §9) — not re-extracted from federalreserve.gov this pass ⚠ |
 | 20 | US model-risk guidance "superseded by revised guidance April 2026" | ⚠ | Repo-internal claim in [../../banking/ai_genai_banking_compliance_guide.md](../../banking/ai_genai_banking_compliance_guide.md); not re-verified at a primary source |
 | 21 | Three lines of defence, committee lattice, lifecycle gates, Cymbal rollout | ⚠ | Industry practice and pedagogical design (this guide's analysis), not external facts; ERM grounding cross-referenced to [../../banking/enterprise_risk_management_guide.md](../../banking/enterprise_risk_management_guide.md) §5 |
-| 22 | SAFR (Safeguards for Agentic Finance at Runtime) MAS information paper exists | ⚠ | Referenced on MAS's FEAT publications page listing; date and text not reviewed |
+| 22 | SAFR (Safeguards for Agentic Finance at Runtime) MAS information paper exists | ✅ | MAS publications page, published 3 July 2026; the paper's text — v1.0, 3 July 2026 and v1.1, 9 October 2026 — is read in [../../banking/safr_guide.md](../../banking/safr_guide.md) §2 |
 
 ## 12. What Could Not Be Verified
 
@@ -666,7 +666,7 @@ Honesty flags beat fabrication. Anything not confirmed at a primary source durin
 - **The exact EU AI Act adoption date** (13 June 2024 Council adoption) — stated only as "adopted 2024" here; the EC pages confirm the in-force date (1 August 2024) but the adoption-day figure was not re-extracted from EUR-Lex.
 - **US model-risk guidance revision (April 2026) and its identifier** — taken from the repo's banking sibling; not re-verified at federalreserve.gov.
 - **MAS information-paper dates for AI model risk (2024) and the AI risk-management consultation (2025)** — referenced through the banking sibling rather than verified at mas.gov.sg this pass.
-- **SAFR (Safeguards for Agentic Finance at Runtime) publication date and content** — only its existence and one-line description were visible on MAS's publications listing.
+- **SAFR (Safeguards for Agentic Finance at Runtime) publication date and content** — only its existence and one-line description were visible on MAS's publications listing. *(Read since: the paper's version table shows v1.0 dated 3 July 2026 and v1.1 dated 9 October 2026 — see [../../banking/safr_guide.md](../../banking/safr_guide.md) §2. This guide's pass did not read it.)*
 - **IMDA press-release dates for the A.I. Verify launch** (May 2022 launch at ATxSG; the press PDF found is dated 1 June 2022) and **the Agentic-AI MAF** (announced 22 January 2026 per press release) — press-level dating only.
 - **Cymbal Bank's customer count and franchise details** in §10 are pedagogical and drawn from repository conventions, not from any real bank disclosure.
 
