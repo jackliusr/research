@@ -849,7 +849,7 @@ Equal allocation:   (56 × 0.33) + (43 × 1.00) + (13 × 1.00) = 18.48 + 43.00 +
 Risk-based:         100% of demand satisfied, by construction
 ```
 
-**66.7% versus 100%.** The risk-based plan does not add effort — the budget is identical — it stops over-serving the bottom of the register, and it buys 5.75 days for the top band with 7 days taken from nine features that were being served at 2 days each against a demand of 1.0 or 0.25. That is the entire trade, and it is a trade, not an improvement in the budget.
+**66.7% versus 100%.** The risk-based plan does not add effort — the budget is identical — it stops over-serving the bottom of the register, and it buys **12 days for the top band**: 7 taken from the four Low-band features and 5 from the five Mid-band features, nine features that were being served 2 days each against a demand of 1.0 or 0.25 (18 days spent for 6 days of demand; the High band needed 18 and had 6). That is the entire trade, and it is a trade, not an improvement in the budget.
 
 **Cost per risk point** (management number, unitless, §12.6): 24 person-days ÷ 112 exposure points = **0.214 person-days per exposure point** — useful only for comparing this release with the next on the same rubric.
 
