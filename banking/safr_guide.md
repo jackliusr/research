@@ -319,7 +319,7 @@ The lineage is honest, and it exposes a tension in the paper's own architecture 
 This is the sentence that makes SAFR architecturally different from prompt-level guardrails, and it is the one to put in front of a development team that has been told "make sure the assistant only does what it's allowed to do". A guardrail asks the model to respect a boundary; a mandate makes the boundary a data structure the agent has no write access to. The claim is about *scope*: an agent cannot widen *what* it may do. It says nothing about an agent choosing *among* the actions in scope in a way its principal would not have chosen — that is the discretionary problem, and SAFR's answer to it is the calibration of the risk profile (§6), not the mandate.
 
 **What the repository does not specify, and a bank must.** Field-level schema; where the mandate lives and who writes it; how a mandate is revoked and how revocation reaches an in-flight agent; the relationship between the mandate and the customer's underlying authority (for a payment agent acting for a corporate client, whose mandate is it — the bank's authority over its own agent, or the client's authority over the bank's agent? SAFR's "principal" is ambiguous here and the case studies do not settle it); and how a mandate expires safely when the Controls Repository is unreachable (§14).
----
+
 
 ## 8. Escalation That Is Substantive, Not Nominal
 
