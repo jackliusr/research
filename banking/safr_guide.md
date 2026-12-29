@@ -25,7 +25,7 @@
 
 **Status legend:** ✅ verified at a primary source during this pass · ⚠ partially verified (secondary source, or the primary source confirms only part) · ❌ could not be verified.
 
----
+
 
 ### Table of Contents
 
@@ -47,7 +47,7 @@
 16. [A SAFR Readiness Questionnaire](#16-a-safr-readiness-questionnaire)
 17. [The Claims Audit](#17-the-claims-audit)
 
----
+
 
 ## 1. Overview: The Gap, the Boundary, the Thesis
 
@@ -64,7 +64,7 @@ Its institutional move is equally deliberate. The paper states that it "does not
 
 **Why the paper still matters after §14's critique.** Because it is the only public specification, so far, of the three questions a supervisor will ask an agentic deployment, written as architecture rather than as principle. A bank can decline the specification and still has to answer the questions. That is the case for, printed in §14 beside the case against.
 
----
+
 
 ## 2. The Document Itself
 
@@ -115,7 +115,7 @@ Its institutional move is equally deliberate. The paper states that it "does not
 
 **Reference code on request only.** "Access to the reference code can be requested from Build_Fin_AI@mas.gov.sg" (publications page) ✅. There is no repository, no schema file, no licence, no version tag. That is a real adoption cost for a bank that wants to test conformance, and §14 counts it.
 
----
+
 
 ## 3. The Problem SAFR Sets Out To Answer
 
@@ -151,7 +151,7 @@ Plus the cascade scenario: "A misconfigured data feed, a corrupted instruction, 
 | MAS (2025), *Guidelines on artificial intelligence risk management* | Reference list only — the paper cites the guidelines without substantive reliance | p.26 ✅ |
 
 **One thing the citation chain does not contain: a finance-specific empirical base.** SAFR cites no measured incident, no loss figure, no deployment statistic, and no survey. Every supporting citation is a framework, a working paper, or a conceptual argument. That is normal for a specification, and it is why §14 can say the paper's case for its own necessity is reasoned, not evidenced. Do not cite SAFR for numbers; it contains none.
----
+
 
 ## 4. The Four Components
 
