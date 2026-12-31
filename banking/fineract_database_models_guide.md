@@ -698,6 +698,7 @@ One page on the `fineract_default` schema:
 - `interest_engines_core_banking_guide.md` — interest calculation mechanics (the savings interest-posting job)
 - `posting_engine_core_banking_guide.md` — posting/journalling mechanics (the `acc_gl_journal_entry` writer)
 - `core_banking_processes_guide.md` — core processes (the lifecycle the worked example walks)
+- `fineract_performance_guide.md` — performance, tuning and sizing (COB arithmetic, indexes and query plans, pools, partitioning and archival)
 - `banking_limits_domain_guide.md` — limits/delinquency domain (the `m_loan_arrears_aging` side)
 - `../technology/oracle_database_guide.md` — the database platform layer
 

@@ -500,4 +500,6 @@ curl -X GET "https://fineract.example.com/fineract-provider/api/v1/jobs/short-na
 - The `POST /v1/jobs/{jobId}?runType=execute` form found in older documentation is **outdated**; the verified form is `?command=executeJob`.
 - `Update loan Summary` was **removed** (changelog `0014`) — loan summaries are now maintained in real time.
 
+**Companion guide:** [fineract_performance_guide.md](fineract_performance_guide.md) covers what these jobs cost at portfolio scale — the COB wall-clock arithmetic, partition and worker counts, and the batch deadline.
+
 *End of guide. Interest background jobs are where the accounting theory meets the batch reality — the jobs are simple in isolation, and the discipline is in the ordering, the idempotency, and the reconciliation.*

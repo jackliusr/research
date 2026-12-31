@@ -976,7 +976,7 @@ git clone https://github.com/apache/fineract.git && cd fineract
 4. Apache Fineract wiki — cwiki.apache.org/confluence/display/FINERACT (FAQ incl. Fineract CN status; FSIP-9 PostgreSQL standardization).
 5. Tyme/GoTyme Bank — gotyme.co.za newsroom (Tyme Group, ~20M customers); public reporting on TymeBank's Fineract-based digital banking platform.
 6. Digital Public Goods Alliance — digitalpublicgoods.net (Apache Fineract verified DPG).
-7. Related guides in this repository: `data_models_banking_insurance_guide.md` (BIAN, banking data models), `end_to_end_banking_processes.md`, `financial_risk_compliance_systems_guide.md` (MAS, BCBS 239, IFRS 9), `financial_technology_overview.md`, `container_certificates_guide.md` and `openscap_guide.md` (image/OS hardening), and the Murex guide (trading/treasury systems).
+7. Related guides in this repository: `data_models_banking_insurance_guide.md` (BIAN, banking data models), `end_to_end_banking_processes.md`, `financial_risk_compliance_systems_guide.md` (MAS, BCBS 239, IFRS 9), `financial_technology_overview.md`, `container_certificates_guide.md` and `openscap_guide.md` (image/OS hardening), and the Murex guide (trading/treasury systems). Companion deep-dives on this shelf: `fineract_database_models_guide.md` (the schema), `fineract_interest_background_jobs_guide.md` (the scheduler and the interest jobs), `fineract_performance_guide.md` (performance, tuning and sizing — the COB arithmetic, pool sizing, indexes, partitioning).
 8. Mojaloop / Payment Hub EE — mojaloop.io; openMF/payment-hub-ee (payments interoperability with Fineract).
 
 ---
