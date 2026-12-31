@@ -605,7 +605,7 @@ The repository owns the mechanics — BLUF and the executive summary are [manage
 The 2022 sample deliberately included "thirty-something-year-old executives at the cutting edge of the new economy (fin-tech, gaming, media)" ✅, which makes the young-leader question part of the construct's own research design rather than an afterthought. The academic treatment is recent and specific: Daldrop, Homan and Buengeler, "Too young to lead? Role incongruity explains age bias against young leaders", *The Leadership Quarterly*, 2025, DOI 10.1016/j.leaqua.2025.101878 (bibliographic record via the Wikipedia reference list, accessed 2026-12-31) ✅ — the title states the finding, and it places age bias in the same theoretical family as the gender and race versions of §7.2.
 
 The practical version: a young technical leader in a bank is read by the same machinery that reads a woman leader or a minority leader, which is to say **as an incongruity with the leadership role before any behaviour is observed** ✅ (role congruity theory). What is available to them is what is available to every incongruity: the record, put in the room as evidence (§11.4); the sponsor, who lends theirs (§11.5); the memo, which does not carry the incongruity (§10.5); and the rehearsal, so that the first live performance is not the first performance (§11.2).
----
+
 
 ## 11. Building It: Practice, Feedback and the Honest Gap
 
@@ -762,7 +762,6 @@ Both cases are sound, and they are not symmetrical in an obvious way, which is w
 What would change this position: a study that measured presence independently of the survey population and predicted a leadership outcome; an instrument with published reliability and an external criterion; or evidence that the reported 2024 shift has changed the allocation of promotions. None of the three was found this pass.
 
 **And nothing above settles the question.** A reader who concludes that a technical leader should ignore the construct entirely and let the record speak has a coherent position, and the guide cannot refute it — only note that it leaves the reading to the room (§14.2(a)). A reader who concludes that presence is a real, trainable, career-critical capability has a coherent position too, and the guide notes that it rests on a survey of executives' opinions (§3.2) and a debunked body-language literature (§14.1(d)). Take one. Just take it with the evidence attached.
----
 
 ## 15. The Cymbal Bank Worked Example (ILLUSTRATIVE)
 
