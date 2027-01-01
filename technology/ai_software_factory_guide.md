@@ -908,7 +908,7 @@ maximum tolerable review multiplier:  r_max = 1 + s · W / R
 | Central | 80 | 20 | 0.45 | 1.40 | **2.80** | Inside, with room |
 | Optimistic | 80 | 20 | 0.55 | 1.30 | **3.20** | Inside, with room |
 
-**The break-even, stated in plain terms [DERIVED].** With writing at 40% of effort (60h of 160h) and review at 19% (30h), the agent can make review **80% more expensive** before the gain vanishes; at 14% writing displaced, review may only rise 50%. Flip it: if review rises 40% (r = 1.4), the writing reduction must be at least `0.4 × 30 ÷ 60 = 20%` in the conservative split, and at least `0.4 × 20 ÷ 80 = 10%` in the central split. **This is the number to instrument first, because it is the number that decides everything else.** Note that it is also the number a vendor case study never reports.
+**The break-even, stated in plain terms [DERIVED].** With writing at 37.5% of effort (60h of 160h) and review at 19% (30h), the agent can make review **80% more expensive** before the gain vanishes; at 25% of the writing displaced (s = 0.25), review may only rise 50%. Flip it: if review rises 40% (r = 1.4), the writing reduction must be at least `0.4 × 30 ÷ 60 = 20%` in the conservative split, and at least `0.4 × 20 ÷ 80 = 10%` in the central split. **This is the number to instrument first, because it is the number that decides everything else.** Note that it is also the number a vendor case study never reports.
 
 **Net hours per feature [DERIVED].**
 
