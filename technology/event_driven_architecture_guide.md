@@ -1078,6 +1078,7 @@ Honest list, in decreasing order of how much it would change the guide:
 - [event_stream_processing_guide.md](event_stream_processing_guide.md) §8 (lines 900–973) — the ESP-in-EDA view, the request-vs-event table, the four patterns, platform roles, compatibility-mode names, data mesh, enterprise event bus.
 - [message_queue_data_loss_guide.md](message_queue_data_loss_guide.md) §10 — outbox and event sourcing as data-loss remedies; §11 lag monitoring; §6 dedupe stores.
 - [legacy_integration_patterns_guide.md](legacy_integration_patterns_guide.md) §7 — event-driven, CQRS, outbox as modernization patterns; §11 for the flagged CQRS date.
+- [cqrs_event_sourcing_guide.md](cqrs_event_sourcing_guide.md) — CQRS and event sourcing as subjects in their own right: the event store contract, projections and rebuilds, snapshots, versioning, and the case against.
 - [complex_event_processing_guide.md](complex_event_processing_guide.md) — CEP, windows and pattern matching over event streams.
 - [kafka_alternatives_guide.md](kafka_alternatives_guide.md), [nats_guide.md](nats_guide.md), [apache_eventmesh_guide.md](apache_eventmesh_guide.md), [kafka_virtualization_guide.md](kafka_virtualization_guide.md) — brokers and runtimes.
 - [monolith_to_microservices_guide.md](monolith_to_microservices_guide.md) — decomposition and migration.
