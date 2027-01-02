@@ -958,7 +958,7 @@ The customer pays **S$1,000.00** on 15 February 2028 (a Tuesday), value-dated th
 
 ### 16.4 A Three-Month Moratorium with Capitalisation
 
-The customer is granted a moratorium covering the three instalments due **31 March, 30 April and 31 May 2028**. Interest accrues and is capitalised monthly at each of those dates (§6.3, §10.3):
+The customer is granted a moratorium: no instalment is paid on any of the four due dates that fall inside the window — **29 February, 31 March, 30 April and 31 May 2028** — and interest is capitalised at the three month-ends shown below (§6.3, §10.3). The count reconciles with what follows: the 47 instalments remaining are re-dated to resume on 30 June 2028, so the term extends three months to 30 April 2032.
 
 | Date | Opening balance | Interest (`× 0.05/12`) | Balance |
 |---|---|---|---|
